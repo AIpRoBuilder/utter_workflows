@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "description": "Daily actions supplied by the existing ActionPlan presets.",
+  "actions": [
+    {
+      "id": "idle",
+      "label": "待机",
+      "description": "轻微呼吸与重心摆动。",
+      "aliases": [
+        "idle",
+        "待机",
+        "站立"
+      ],
+      "plan": {
+        "preset": "idle"
+      }
+    },
+    {
+      "id": "wave",
+      "label": "挥手",
+      "description": "缓慢抬起右手挥动，肩膀、另一只手臂、躯干和腿部自然跟随。",
+      "aliases": [
+        "wave",
+        "招手",
+        "挥手",
+        "挥手打招呼"
+      ],
+      "plan": {
+        "preset": "wave"
+      }
+    },
+    {
+      "id": "walk",
+      "label": "走路",
+      "description": "原地摆臂迈步的行走循环。",
+      "aliases": [
+        "walk",
+        "步行",
+        "行走",
+        "走路"
+      ],
+      "plan": {
+        "preset": "walk"
+      }
+    },
+    {
+      "id": "run",
+      "label": "跑步",
+      "description": "前倾、摆臂并抬膝的跑步循环。",
+      "aliases": [
+        "run",
+        "奔跑",
+        "跑步"
+      ],
+      "plan": {
+        "preset": "run"
+      }
+    },
+    {
+      "id": "jump",
+      "label": "跳跃",
+      "description": "下蹲蓄力、起跳、腾空和落地循环。",
+      "aliases": [
+        "jump",
+        "跳",
+        "跳跃"
+      ],
+      "plan": {
+        "preset": "jump"
+      }
+    },
+    {
+      "id": "bow",
+      "label": "鞠躬",
+      "description": "上身向前鞠躬并恢复。",
+      "aliases": [
+        "bow",
+        "鞠躬"
+      ],
+      "plan": {
+        "preset": "bow"
+      }
+    },
+    {
+      "id": "turn",
+      "label": "转身",
+      "description": "原地绕竖轴旋转 360 度。",
+      "aliases": [
+        "turn",
+        "旋转",
+        "转身"
+      ],
+      "plan": {
+        "preset": "turn"
+      }
+    },
+    {
+      "id": "sit",
+      "label": "坐下",
+      "description": "下蹲坐到凳子上、稍作停留后起身。",
+      "aliases": [
+        "sit",
+        "坐",
+        "坐下",
+        "坐姿"
+      ],
+      "plan": {
+        "preset": "sit"
+      }
+    },
+    {
+      "id": "dance",
+      "label": "跳舞",
+      "description": "左右摆动髋部并交替抬臂的舞蹈循环。",
+      "aliases": [
+        "dance",
+        "舞蹈",
+        "跳舞"
+      ],
+      "plan": {
+        "preset": "dance"
+      }
+    },
+    {
+      "id": "punch",
+      "label": "出拳",
+      "description": "收拳蓄力后向前出右拳，再收回。",
+      "aliases": [
+        "punch",
+        "冲拳",
+        "出拳",
+        "打拳"
+      ],
+      "plan": {
+        "preset": "punch"
+      }
+    },
+    {
+      "id": "kick",
+      "label": "踢腿",
+      "description": "抬右膝并向前踢腿，再收回。",
+      "aliases": [
+        "kick",
+        "踢",
+        "踢腿"
+      ],
+      "plan": {
+        "preset": "kick"
+      }
+    },
+    {
+      "id": "clap",
+      "label": "鼓掌",
+      "description": "双手在胸前合拢、分开的鼓掌循环。",
+      "aliases": [
+        "clap",
+        "拍手",
+        "鼓掌"
+      ],
+      "plan": {
+        "preset": "clap"
+      }
+    },
+    {
+      "id": "point",
+      "label": "指向",
+      "description": "抬起右臂指向前方并转头注视。",
+      "aliases": [
+        "point",
+        "指",
+        "指向"
+      ],
+      "plan": {
+        "preset": "point"
+      }
+    },
+    {
+      "id": "nod",
+      "label": "点头",
+      "description": "上下点头两次。",
+      "aliases": [
+        "nod",
+        "点头"
+      ],
+      "plan": {
+        "preset": "nod"
+      }
+    },
+    {
+      "id": "shake_head",
+      "label": "摇头",
+      "description": "左右摇头。",
+      "aliases": [
+        "shake_head",
+        "摇头"
+      ],
+      "plan": {
+        "preset": "shake_head"
+      }
+    },
+    {
+      "id": "shrug",
+      "label": "耸肩",
+      "description": "双肩抬起、摊开双手。",
+      "aliases": [
+        "shrug",
+        "耸肩"
+      ],
+      "plan": {
+        "preset": "shrug"
+      }
+    },
+    {
+      "id": "cheer",
+      "label": "欢呼",
+      "description": "双臂高举并欢呼。",
+      "aliases": [
+        "cheer",
+        "庆祝",
+        "欢呼"
+      ],
+      "plan": {
+        "preset": "cheer"
+      }
+    },
+    {
+      "id": "kneel_sway",
+      "label": "卧跪晃动",
+      "description": "双膝跪地、上身伏低，髋部与上身缓慢左右晃动。",
+      "aliases": [
+        "kneel_sway",
+        "卧跪晃动",
+        "卧跪在地上晃动",
+        "卧跪在地上左右晃动",
+        "跪地晃动",
+        "ground_sway"
+      ],
+      "plan": {
+        "preset": "kneel_sway"
+      }
+    },
+    {
+      "id": "kneel_sit",
+      "label": "跪坐",
+      "description": "双膝并拢跪坐在地上，小腿收在身下，上身轻微呼吸摆动。",
+      "aliases": [
+        "kneel_sit",
+        "跪坐",
+        "跪坐在地上",
+        "seiza",
+        "正坐"
+      ],
+      "plan": {
+        "preset": "kneel_sit"
+      }
+    },
+    {
+      "id": "lie_open",
+      "label": "躺地张开双腿",
+      "description": "仰卧在地上，双腿向两侧自然张开，呼吸轻微起伏。",
+      "aliases": [
+        "lie_open",
+        "躺在地上张开双腿",
+        "躺地张开双腿",
+        "仰卧张开双腿",
+        "躺在地上分腿",
+        "lying_open_legs"
+      ],
+      "plan": {
+        "preset": "lie_open"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "artifacts": {
+    "log": "nodes/b59333406b24457fb805a69b5e20496b/00000003/logs/TorsoHeadMotion_test.log",
+    "source": "nodes/b59333406b24457fb805a69b5e20496b/00000003/TorsoHeadMotion.py",
+    "test": "nodes/b59333406b24457fb805a69b5e20496b/00000003/tests/test_TorsoHeadMotion.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "11323cc902b19f52d69cc61eacf6ff92e9931829570c04d58eef4f230ad7b4b1",
+    "test": "134448ddd5cfebf92e98fbb37256c89b21099ae230dc9554c4cc8c96b71e8c3b"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionInterpreter": "e1a861f286a48a2eedac92c2cca7e262e5c1eb2bfc477dc73de94c52f2992e32",
+      "BaseMotion": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "de912c214148d0b0367c796f9bc81bafd05df7529cc070a396c5ff13e7c52663"
+  },
+  "input_fingerprint": "40ad62e875f22b9cf7219e163e5afa1be28a507566fd87a768ea5b25f3b41356",
+  "node_id": "b59333406b24457fb805a69b5e20496b",
+  "node_name": "TorsoHeadMotion",
+  "scheme": "utter-agent-1",
+  "source_digest": "11323cc902b19f52d69cc61eacf6ff92e9931829570c04d58eef4f230ad7b4b1",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionInterpreter",
+      "BaseMotion"
+    ],
+    "desc": "Extract root/pelvis/spine/head rotations and root/pelvis locations from the base motion, apply interpreter torso/head overrides (custom rotation/location curves) in preference to scale/include, otherwise scale/include; always retain every BaseMotion frame and add rounded override at-times; output channel plan plus per-axis rotation/location amplitudes and moved/held joints.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "TorsoHeadMotion",
+    "type": "TorsoHeadMotion"
+  },
+  "version": 3
+}

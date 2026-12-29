@@ -1,0 +1,44 @@
+{
+  "artifacts": {
+    "log": "nodes/b59333406b24457fb805a69b5e20496b/00000001/logs/TorsoHeadMotion_test.log",
+    "source": "nodes/b59333406b24457fb805a69b5e20496b/00000001/TorsoHeadMotion.py",
+    "test": "nodes/b59333406b24457fb805a69b5e20496b/00000001/tests/test_TorsoHeadMotion.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "cfd1b6971e9bcf90243048c33bd583de6b8b3888ca52b190e34cc577fc562e08",
+    "test": "13f360f50b07650f2c44ce9509a9b998b8018c1fce1ffda897d10a839e81fcdf"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionInterpreter": "58360438fef27cce740b8514bd28d7d79acd10f8e293e474aeff22ec6482fc91",
+      "BaseMotion": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "41dd2d7fc3f787e77b28014fd1a786a217658236528c956519d0ce1e880b6562"
+  },
+  "input_fingerprint": "b07b1ec324475137f0f7179b4a8d6106967ec033a9813d64f891af3b942a0adb",
+  "node_id": "b59333406b24457fb805a69b5e20496b",
+  "node_name": "TorsoHeadMotion",
+  "scheme": "utter-agent-1",
+  "source_digest": "cfd1b6971e9bcf90243048c33bd583de6b8b3888ca52b190e34cc577fc562e08",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionInterpreter",
+      "BaseMotion"
+    ],
+    "desc": "Extract root/pelvis/spine/head rotations and root/pelvis locations from the base motion, apply the interpreter torso/head scale and include list, and output the torso/head channel plan plus per-axis rotation/location amplitudes and moved/held joints.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "TorsoHeadMotion",
+    "type": "TorsoHeadMotion"
+  },
+  "version": 1
+}

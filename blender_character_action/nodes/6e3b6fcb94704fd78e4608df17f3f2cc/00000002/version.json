@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "log": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000002/logs/ActionInterpreter_test.log",
+    "source": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000002/ActionInterpreter.py",
+    "test": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000002/tests/test_ActionInterpreter.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "e1a861f286a48a2eedac92c2cca7e262e5c1eb2bfc477dc73de94c52f2992e32",
+    "test": "1070fae342afe44a20257bf82fc40f11e86e0e8ca138cb0ae556da048b020cf2"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionCatalog": "59c9b5942220f8b8cf3ca758988977876c0085e7ba8c4c24238f1c84bd2375bb",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "fa54dca9848b55d25fe719a5e8b5999335157f441e5f36f4773cf02e1c44e685"
+  },
+  "input_fingerprint": "9424745032f40eed2b7335f381b23b14bb5a7ddb1ec436982659b10fe1fd59dc",
+  "node_id": "6e3b6fcb94704fd78e4608df17f3f2cc",
+  "node_name": "ActionInterpreter",
+  "scheme": "utter-agent-1",
+  "source_digest": "e1a861f286a48a2eedac92c2cca7e262e5c1eb2bfc477dc73de94c52f2992e32",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionCatalog"
+    ],
+    "desc": "Host-agent interpretation step. The assistant reads ActionCatalog/action library and submits a JSON interpretation: one base_action, optional action label, separate limbs and torso_head intents, amplitude scales, optional control include lists and optional per-control override curves (absolute values at normalized times, linear interpolation) for custom motions. Utter nodes do not call LLMs; the assistant fills this node.",
+    "enable": true,
+    "ext_data": {
+      "desc": "JSON object with interpretation: base_action, optional label, limbs/torso_head {intent, amplitude_scale, include, overrides, notes}, optional summary. overrides maps control -> {rotations|locations:[{at:0..1,value:[x,y,z]}]}; limb controls rotations only; torso root/pelvis also locations.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "interpretation": "object"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionInterpreter",
+    "type": "ActionInterpreter"
+  },
+  "version": 2
+}

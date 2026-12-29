@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "log": "nodes/2aaa555a2de54957956bf695aeb8e617/00000002/logs/CharacterRequest_test.log",
+    "source": "nodes/2aaa555a2de54957956bf695aeb8e617/00000002/CharacterRequest.py",
+    "test": "nodes/2aaa555a2de54957956bf695aeb8e617/00000002/tests/test_CharacterRequest.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+    "test": "a05d118a8087dda3638325bce86325afd16b272fc053fe4e8e3c5c43c81849a8"
+  },
+  "fingerprint_inputs": {
+    "parents": {},
+    "scheme": "utter-agent-1",
+    "spec": "d5d21d19da8a02fdb43bc8a2dabd9abb15a2ba376ac219918127bf1a235d8d1d"
+  },
+  "input_fingerprint": "7a9fd4b75eb8d83feca5614e2f987d6bb7f399067474a07ae543293ca9912a9d",
+  "node_id": "2aaa555a2de54957956bf695aeb8e617",
+  "node_name": "CharacterRequest",
+  "scheme": "utter-agent-1",
+  "source_digest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+  "spec": {
+    "desc": "Parse and validate the white-model action request: action plus optional duration/fps/resolution (defaults 4 seconds, 24 fps, 720x720). No character name, appearance, initial image or library lookup.",
+    "enable": true,
+    "ext_data": {
+      "desc": "Plain text with labeled fields 动作/action and optional 时长/duration, 帧率/fps, 分辨率/resolution. Name/appearance labels are ignored if present.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "request": "string"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterRequest",
+    "type": "CharacterRequest"
+  },
+  "version": 2
+}

@@ -1,0 +1,42 @@
+{
+  "artifacts": {
+    "log": "nodes/22d90f9357cd401aa59d51fe06dcdd0c/00000001/logs/BaseMotion_test.log",
+    "source": "nodes/22d90f9357cd401aa59d51fe06dcdd0c/00000001/BaseMotion.py",
+    "test": "nodes/22d90f9357cd401aa59d51fe06dcdd0c/00000001/tests/test_BaseMotion.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+    "test": "ccd712fd9fd8b1756f7027c6394dc061a33326452407844e872a73f91eabeb08"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionLibrary": "a4688275bcb691f221376649f89e1a171f4ced3fd6544925864cacde939bdd72",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "0c0b84a0b4ca88d15e4936a4c4617e6551430f156955dbc78726082307211c36"
+  },
+  "input_fingerprint": "c3f07cd1b84750ba2198983b513ab5872e1c26c15351b2131bd33a88d7c4e334",
+  "node_id": "22d90f9357cd401aa59d51fe06dcdd0c",
+  "node_name": "BaseMotion",
+  "scheme": "utter-agent-1",
+  "source_digest": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionLibrary"
+    ],
+    "desc": "Generate the complete base action keyframes from the action resolved by ActionLibrary, using the existing 20 daily presets, 73 safe poses and pose transitions. This is the monolithic motion source before channel splitting.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "BaseMotion",
+    "type": "BaseMotion"
+  },
+  "version": 1
+}

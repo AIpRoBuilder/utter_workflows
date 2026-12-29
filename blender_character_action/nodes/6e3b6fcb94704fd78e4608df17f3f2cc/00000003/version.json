@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "log": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000003/logs/ActionInterpreter_test.log",
+    "source": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000003/ActionInterpreter.py",
+    "test": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000003/tests/test_ActionInterpreter.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "b58fbd59eeeb8fd72389d798c9a49b762a56044b74755785a7c1a16543c4e78c",
+    "test": "8ff9d1c9e6c15f64e284f2ea1a2fdb523607b17e37f762b3f9f64d469a10f8a9"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionCatalog": "59c9b5942220f8b8cf3ca758988977876c0085e7ba8c4c24238f1c84bd2375bb",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "2dcda55aa73cd50bb09e990b6a64a39a982cc19f64bebaf068995890696e2312"
+  },
+  "input_fingerprint": "51b281274f1b0afbe0a1356f266518851321a3f18bc784131f9fa1e8ccbd8ba1",
+  "node_id": "6e3b6fcb94704fd78e4608df17f3f2cc",
+  "node_name": "ActionInterpreter",
+  "scheme": "utter-agent-1",
+  "source_digest": "b58fbd59eeeb8fd72389d798c9a49b762a56044b74755785a7c1a16543c4e78c",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionCatalog"
+    ],
+    "desc": "Host-agent interpretation step. The assistant reads ActionCatalog/action library and submits a JSON interpretation: one base_action, optional action label, separate limbs and torso_head intents, amplitude scales, include lists, optional per-control override curves, optional summary, and a REQUIRED gravity/comfort object {support, balance, notes}. Prefer safe library poses and natural supported ranges; custom overrides are guard-checked for torso/neck/root/pelvis comfort. Utter nodes do not call LLMs; the assistant fills this node.",
+    "enable": true,
+    "ext_data": {
+      "desc": "JSON object with interpretation: base_action, optional label, limbs/torso_head {intent, amplitude_scale, include, overrides, notes}, optional summary, and REQUIRED comfort {support:[...], balance:\"...\", notes:\"...\"}. overrides maps control -> {rotations|locations:[{at:0..1,value:[x,y,z]}]}.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "interpretation": "object"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionInterpreter",
+    "type": "ActionInterpreter"
+  },
+  "version": 3
+}

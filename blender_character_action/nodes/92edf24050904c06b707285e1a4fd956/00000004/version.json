@@ -1,0 +1,43 @@
+{
+  "artifacts": {
+    "log": "nodes/92edf24050904c06b707285e1a4fd956/00000004/logs/ActionLibrary_test.log",
+    "source": "nodes/92edf24050904c06b707285e1a4fd956/00000004/ActionLibrary.py",
+    "test": "nodes/92edf24050904c06b707285e1a4fd956/00000004/tests/test_ActionLibrary.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "a4688275bcb691f221376649f89e1a171f4ced3fd6544925864cacde939bdd72",
+    "test": "c1afd18674177dc7e1fc6fe7fb82204ef94b59c32756a62607cfab2ff752ffb1"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionInterpreter": "b58fbd59eeeb8fd72389d798c9a49b762a56044b74755785a7c1a16543c4e78c",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "3294adc0c478e18cf47f5a8594caae1533a8c7008503bda3102f2364219fab88"
+  },
+  "input_fingerprint": "1a8aa860c5bec3ef960e45ba6f3ffa00abd1d1b9f7a4b10afde3238efe91a90f",
+  "node_id": "92edf24050904c06b707285e1a4fd956",
+  "node_name": "ActionLibrary",
+  "revalidated_from": 3,
+  "scheme": "utter-agent-1",
+  "source_digest": "a4688275bcb691f221376649f89e1a171f4ced3fd6544925864cacde939bdd72",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionInterpreter"
+    ],
+    "desc": "Resolve the interpreter-selected base_action against the local action library: daily actions, 73 safe poses and pose transitions. It no longer matches the raw user query.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionLibrary",
+    "type": "ActionLibrary"
+  },
+  "version": 4
+}

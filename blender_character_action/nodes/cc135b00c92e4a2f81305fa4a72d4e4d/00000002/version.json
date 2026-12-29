@@ -1,0 +1,42 @@
+{
+  "artifacts": {
+    "log": "nodes/cc135b00c92e4a2f81305fa4a72d4e4d/00000002/logs/FrameExporter_test.log",
+    "source": "nodes/cc135b00c92e4a2f81305fa4a72d4e4d/00000002/FrameExporter.py",
+    "test": "nodes/cc135b00c92e4a2f81305fa4a72d4e4d/00000002/tests/test_FrameExporter.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "5787f3e9da10d1226471914a352d4127bad189e8f70f9821b13a414062bae713",
+    "test": "919c3ef0137d08c6158971af64d55d5f311e10bffc6afa7b5a37cb2bc119a244"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "BlenderAnimator": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "923a880d90acf60180b60c2c2442b363b9847d48dfd844d02a4ec901d670f007"
+  },
+  "input_fingerprint": "370c91b597b55b8e6f4654dcbeb6b7afd6a6531fe0156bbaea5d493e01e60c08",
+  "node_id": "cc135b00c92e4a2f81305fa4a72d4e4d",
+  "node_name": "FrameExporter",
+  "scheme": "utter-agent-1",
+  "source_digest": "5787f3e9da10d1226471914a352d4127bad189e8f70f9821b13a414062bae713",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "BlenderAnimator"
+    ],
+    "desc": "Extract one white-model screenshot every 2 seconds (not every frame) from the rendered MP4, name them screenshot_0001.png..., and verify the exact 2-second screenshot count.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "FrameExporter",
+    "type": "FrameExporter"
+  },
+  "version": 2
+}

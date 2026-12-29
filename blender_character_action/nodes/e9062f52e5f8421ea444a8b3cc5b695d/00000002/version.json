@@ -1,0 +1,46 @@
+{
+  "artifacts": {
+    "log": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000002/logs/ActionPlan_test.log",
+    "source": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000002/ActionPlan.py",
+    "test": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000002/tests/test_ActionPlan.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "23c10351dc53f56dc536a7f24d898eb8eac7fea356509abd953b15f8737a5bb9",
+    "test": "c6365b282fdbd3338ef7e1c906906ad6f12a4c8dde54106f3ec86e444f3d38c8"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "CharacterLookup": "3dda2da9681cff456650416d37af7c431cf1d5cc5245b8828e14d63005c464f2",
+      "CharacterRequest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "48c3dbc7e412e3139d722efe7e13267c967ce0e9dc93c38e3b2d643093274c02"
+  },
+  "input_fingerprint": "1dc3627aacea6a257ade7fca461ad8293ef58886b5423c62599be0a4d3d241c9",
+  "node_id": "e9062f52e5f8421ea444a8b3cc5b695d",
+  "node_name": "ActionPlan",
+  "revalidated_from": 1,
+  "scheme": "utter-agent-1",
+  "source_digest": "23c10351dc53f56dc536a7f24d898eb8eac7fea356509abd953b15f8737a5bb9",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "CharacterLookup"
+    ],
+    "desc": "Validate a built-in preset, a sequence of preset segments, or custom keyframes, and convert it into one-based frame keyframes for the requested duration and fps.",
+    "enable": true,
+    "ext_data": {
+      "desc": "JSON object {\"plan\":{\"preset\":\"wave\"}} or {\"plan\":{\"segments\":[{\"preset\":\"wave\",\"seconds\":2.0}]}} or {\"plan\":{\"keyframes\":[{\"at_seconds\":0.0,\"rotations\":{...},\"locations\":{...}}]}}. Presets: idle, wave, walk, run, jump, bow, turn, sit, dance, punch, kick, clap, point, nod, shake_head, shrug, cheer.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "plan": "object"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionPlan",
+    "type": "ActionPlan"
+  },
+  "version": 2
+}

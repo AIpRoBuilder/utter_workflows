@@ -1,0 +1,43 @@
+{
+  "artifacts": {
+    "log": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000009/logs/BlenderAnimator_test.log",
+    "source": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000009/BlenderAnimator.py",
+    "test": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000009/tests/test_BlenderAnimator.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+    "test": "e39e652bd5906e5b61010645a4e19bfa613e89f97204276b763997c65dee37f2"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionPlan": "e95267a52860b1e492c40dfb2ad2f0511e8fafd2c486c2b1858d9cc9a125e9f7",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "afe384f633ddded1747e608a7468b39ce11e1309f425033146372d3f7196d8df"
+  },
+  "input_fingerprint": "326c49918b5f19e424eb658ac74157b6c7726d9c6ff5d0d270412d94f3209dd5",
+  "node_id": "797d43ba63f2461e9b89b13eb5e36894",
+  "node_name": "BlenderAnimator",
+  "revalidated_from": 8,
+  "scheme": "utter-agent-1",
+  "source_digest": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionPlan"
+    ],
+    "desc": "Reopen the fixed uncoloured v6 standard white mannequin, apply the action keyframes and render the requested H.264 MP4. Uses the new low/front 3/4 camera (-2.4,-6.0,0.9); no character lookup, colouring or appearance variation.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "BlenderAnimator",
+    "type": "BlenderAnimator"
+  },
+  "version": 9
+}

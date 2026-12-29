@@ -1,0 +1,231 @@
+from __future__ import annotations
+
+from typing import Any
+
+from ag_ui_workflow.nodes import WorkflowStepNode
+from ag_ui_workflow.workflow_types import StepRunOutput
+
+_LIMB_CONTROLS = (
+    "CTRL_upper_arm_R", "CTRL_forearm_R", "CTRL_hand_R",
+    "CTRL_upper_arm_L", "CTRL_forearm_L", "CTRL_hand_L",
+    "CTRL_thigh_R", "CTRL_shin_R", "CTRL_foot_R",
+    "CTRL_thigh_L", "CTRL_shin_L", "CTRL_foot_L",
+)
+_GROUPS = {
+    "arms": ("CTRL_upper_arm_R", "CTRL_forearm_R", "CTRL_hand_R", "CTRL_upper_arm_L", "CTRL_forearm_L", "CTRL_hand_L"),
+    "legs": ("CTRL_thigh_R", "CTRL_shin_R", "CTRL_foot_R", "CTRL_thigh_L", "CTRL_shin_L", "CTRL_foot_L"),
+}
+_GROUP_OF = {control: group for group, controls in _GROUPS.items() for control in controls}
+_EPSILON = 0.01
+
+
+def _scale_for(value: Any) -> dict[str, float]:
+    if isinstance(value, (int, float)) and not isinstance(value, bool):
+        number = float(value)
+        return {"arms": number, "legs": number}
+    if isinstance(value, dict):
+        result = {}
+        for group in ("arms", "legs"):
+            raw = value.get(group, 1.0)
+            if isinstance(raw, bool) or not isinstance(raw, (int, float)) or not 0.0 <= float(raw) <= 2.0:
+                raise ValueError("LimbMotion amplitude_scale values must be numbers between 0 and 2.")
+            result[group] = float(raw)
+        return result
+    raise ValueError("LimbMotion amplitude_scale must be a number or an object with arms/legs.")
+
+
+def _include(value: Any) -> set[str]:
+    if value is None:
+        return set(_LIMB_CONTROLS)
+    if not isinstance(value, list):
+        raise ValueError("LimbMotion include must be a list of control names or null.")
+    controls: set[str] = set()
+    for item in value:
+        name = str(item or "").strip()
+        if name not in _LIMB_CONTROLS:
+            raise ValueError(f"LimbMotion include contains an unknown control: {name}")
+        controls.add(name)
+    return controls or set(_LIMB_CONTROLS)
+
+
+def _overrides(value: Any) -> dict[str, Any]:
+    if value is None:
+        return {}
+    if not isinstance(value, dict):
+        raise ValueError("LimbMotion overrides must be an object.")
+    result: dict[str, Any] = {}
+    for control, spec in value.items():
+        if control not in _LIMB_CONTROLS:
+            raise ValueError(f"LimbMotion overrides contains an unknown control: {control}")
+        if not isinstance(spec, dict):
+            raise ValueError(f"LimbMotion overrides[{control}] must be an object.")
+        if "locations" in spec:
+            raise ValueError("LimbMotion cannot override locations.")
+        points_raw = spec.get("rotations")
+        if not isinstance(points_raw, list) or not points_raw:
+            raise ValueError(f"LimbMotion overrides[{control}] must contain rotations.")
+        points: list[dict[str, Any]] = []
+        for index, point in enumerate(points_raw):
+            if not isinstance(point, dict) or set(point) != {"at", "value"}:
+                raise ValueError(f"LimbMotion overrides[{control}][{index}] must contain at and value.")
+            at = point["at"]
+            value_raw = point["value"]
+            if isinstance(at, bool) or not isinstance(at, (int, float)) or not 0.0 <= float(at) <= 1.0:
+                raise ValueError(f"LimbMotion overrides[{control}][{index}].at must be between 0 and 1.")
+            if not isinstance(value_raw, list) or len(value_raw) != 3 or any(isinstance(x, bool) or not isinstance(x, (int, float)) for x in value_raw):
+                raise ValueError(f"LimbMotion overrides[{control}][{index}].value must be three numbers.")
+            points.append({"at": float(at), "value": [float(x) for x in value_raw]})
+        result[control] = {"rotations": sorted(points, key=lambda item: item["at"])}
+    return result
+
+
+def _sample_curve(points: list[dict[str, Any]], at: float) -> list[float]:
+    if at <= points[0]["at"]:
+        return list(points[0]["value"])
+    if at >= points[-1]["at"]:
+        return list(points[-1]["value"])
+    for left, right in zip(points, points[1:]):
+        if left["at"] <= at <= right["at"]:
+            span = right["at"] - left["at"]
+            if span <= 0:
+                return list(left["value"])
+            fraction = (at - left["at"]) / span
+            return [round(left["value"][i] + (right["value"][i] - left["value"][i]) * fraction, 4) for i in range(3)]
+    return list(points[-1]["value"])
+
+
+def _override_frames(overrides: dict[str, Any], total_frames: int, base_frames: list[int] | None = None) -> list[int]:
+    frames: set[int] = set(base_frames or []) | {1, total_frames}
+    for spec in overrides.values():
+        for point in spec.get("rotations", []):
+            at = float(point["at"])
+            frame = int(round(1 + at * (total_frames - 1)))
+            frames.add(max(1, min(total_frames, frame)))
+    return sorted(frames)
+
+
+def _axis_report(values_by_control: dict[str, list[list[float]]], control: str, kind: str, group: str) -> dict[str, Any]:
+    rows = values_by_control[control]
+    axes: dict[str, dict[str, float]] = {}
+    moved = False
+    for axis, name in enumerate(("x", "y", "z")):
+        vals = [row[axis] for row in rows]
+        amplitude = max(vals) - min(vals)
+        if amplitude > _EPSILON:
+            moved = True
+        axes[name] = {"min": round(min(vals), 4), "max": round(max(vals), 4), "amplitude": round(amplitude, 4)}
+    return {"control": control, "kind": kind, "group": group, "axes": axes, "moved": moved}
+
+
+def _joint_summary(joints: list[dict[str, Any]]) -> str:
+    parts: list[str] = []
+    for item in joints:
+        if not item["moved"]:
+            continue
+        axes = []
+        for axis in ("x", "y", "z"):
+            value = item["axes"][axis]["amplitude"]
+            if value > _EPSILON:
+                axes.append(f"{axis.upper()} {value:g}°")
+        if axes:
+            parts.append(f"{item['control']}: " + " / ".join(axes))
+    return "；".join(parts)
+
+
+class LimbMotion(WorkflowStepNode):
+    STEP_ID = "LimbMotion"
+    TITLE = "生成四肢动作计划"
+    PROMPT = "no need for ext data"
+    DEPENDENCIES = ["CharacterRequest", "ActionInterpreter", "BaseMotion"]
+    INPUT_REQUIRED = False
+
+    def process_input(
+        self,
+        user_input: str,
+        dependency_results: dict[str, StepRunOutput],
+        session_state: dict[str, Any],
+    ) -> StepRunOutput:
+        del user_input, session_state
+        request = dependency_results.get("CharacterRequest")
+        interpreter = dependency_results.get("ActionInterpreter")
+        base = dependency_results.get("BaseMotion")
+        if request is None or interpreter is None or base is None:
+            raise ValueError("LimbMotion requires CharacterRequest, ActionInterpreter and BaseMotion outputs.")
+        base_data = base.derived
+        base_keyframes = base_data.get("keyframes")
+        if not isinstance(base_keyframes, list) or not base_keyframes:
+            raise ValueError("BaseMotion output is missing full keyframes.")
+        limbs = interpreter.derived.get("limbs")
+        if not isinstance(limbs, dict):
+            raise ValueError("ActionInterpreter output is missing limbs.")
+        scale = _scale_for(limbs.get("amplitude_scale"))
+        active = _include(limbs.get("include"))
+        overrides = _overrides(limbs.get("overrides"))
+        total_frames = int(base_data.get("frame_count") or 0) or max(int(item.get("frame") or 0) for item in base_keyframes)
+        if total_frames <= 1:
+            total_frames = 2
+        baseline = base_keyframes[0].get("rotations") if isinstance(base_keyframes[0], dict) else None
+        if not isinstance(baseline, dict):
+            raise ValueError("BaseMotion keyframe 1 is missing rotations.")
+        missing = [name for name in _LIMB_CONTROLS if name not in baseline]
+        if missing:
+            raise ValueError("BaseMotion keyframes are missing limb controls: " + ", ".join(missing))
+        output_frames: list[dict[str, Any]] = []
+        base_by_frame = {int(item.get("frame")): item for item in base_keyframes if isinstance(item, dict)}
+        for frame_number in _override_frames(overrides, total_frames, [int(item.get("frame")) for item in base_keyframes if isinstance(item, dict)]):
+            base_frame = base_by_frame.get(frame_number)
+            if base_frame is None:
+                base_frame = min(base_keyframes, key=lambda item: abs(int(item.get("frame") or 0) - frame_number))
+            if not isinstance(base_frame, dict):
+                raise ValueError("BaseMotion keyframe is invalid.")
+            base_rots = base_frame.get("rotations")
+            if not isinstance(base_rots, dict):
+                raise ValueError("BaseMotion keyframe is missing rotations.")
+            rotations: dict[str, list[float]] = {}
+            for name in _LIMB_CONTROLS:
+                base_value = [float(x) for x in base_rots[name]]
+                base0 = [float(x) for x in baseline[name]]
+                if name in overrides:
+                    at = (frame_number - 1) / (total_frames - 1)
+                    value = _sample_curve(overrides[name]["rotations"], at)
+                elif name in active:
+                    factor = scale[_GROUP_OF[name]]
+                    value = [round(base0[i] + (base_value[i] - base0[i]) * factor, 4) for i in range(3)]
+                else:
+                    value = base0
+                rotations[name] = value
+            output_frames.append({"frame": frame_number, "rotations": rotations, "locations": {}})
+        values_by_control: dict[str, list[list[float]]] = {}
+        for name in _LIMB_CONTROLS:
+            values_by_control[name] = [frame["rotations"][name] for frame in output_frames]
+        joints = [_axis_report(values_by_control, name, "rotation", _GROUP_OF[name]) for name in _LIMB_CONTROLS]
+        moved_joints = [item["control"] for item in joints if item["moved"]]
+        held = [name for name in _LIMB_CONTROLS if name not in active and name not in overrides]
+        summary = _joint_summary(joints)
+        card = {
+            "kind": "text",
+            "label": "四肢动作计划",
+            "summary": f"四肢：{limbs.get('intent') or ''}；运动关节：{', '.join(moved_joints) if moved_joints else '无'}",
+            "rows": [
+                {"name": "基础动作", "value": str(base_data.get("action_label") or interpreter.derived.get("base_action") or "")},
+                {"name": "关节幅度", "value": summary or "无"},
+                {"name": "幅度缩放", "value": f"arms={scale['arms']:g}, legs={scale['legs']:g}"},
+            ],
+        }
+        derived = {
+            "channel": "limbs",
+            "controls": list(_LIMB_CONTROLS),
+            "keyframes": output_frames,
+            "joints": joints,
+            "moved_joints": moved_joints,
+            "held_controls": held,
+            "joint_summary": summary,
+            "amplitude_scale": scale,
+            "include": sorted(active),
+            "overrides": overrides,
+            "intent": str(limbs.get("intent") or ""),
+            "notes": str(limbs.get("notes") or ""),
+            "base_action": str(interpreter.derived.get("base_action") or ""),
+            "frame_count": len(output_frames),
+        }
+        return StepRunOutput(card=card, derived=derived)

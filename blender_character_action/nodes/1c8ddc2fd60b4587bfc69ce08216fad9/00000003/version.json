@@ -1,0 +1,49 @@
+{
+  "artifacts": {
+    "log": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000003/logs/CharacterResult_test.log",
+    "source": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000003/CharacterResult.py",
+    "test": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000003/tests/test_CharacterResult.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "b490ae3614a0e432f0a40739db0a1ea5f4a910e611f05b567b403b8e69ee9bd1",
+    "test": "2f3e80f43f65e4b423c43c07f89a31fede1e7c03263fa12ee8d53a4af6a49d42"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "AIVideo": "dbcfbfec9148942d9074e8f04fe4325736b0df4bf79d39fab52bd1e41d8530c8",
+      "ActionPlan": "23c10351dc53f56dc536a7f24d898eb8eac7fea356509abd953b15f8737a5bb9",
+      "BlenderAnimator": "24aa37708d3b10bdfeaf5e9983069172f0bbdbbcd8483ba6a6d6fa18909c8a96",
+      "CharacterLookup": "3dda2da9681cff456650416d37af7c431cf1d5cc5245b8828e14d63005c464f2",
+      "CharacterRequest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "e4b2f0d780db83a07fa612104f838f93c772906ffad67d7d6dd569b2baee1b6d"
+  },
+  "input_fingerprint": "c4c56f4bfc8bc27401a248daad1a4c4f87946d406d30be1c2cbbabb9695ff49c",
+  "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+  "node_name": "CharacterResult",
+  "revalidated_from": 2,
+  "scheme": "utter-agent-1",
+  "source_digest": "b490ae3614a0e432f0a40739db0a1ea5f4a910e611f05b567b403b8e69ee9bd1",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "CharacterLookup",
+      "ActionPlan",
+      "BlenderAnimator",
+      "AIVideo"
+    ],
+    "desc": "Verify the initial image, AI MP4/poster, Blender reference MP4/poster and .blend, present the AI video as the final card, retain reference metadata, and emit a new-character archive including its initial image.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterResult",
+    "type": "CharacterResult"
+  },
+  "version": 3
+}

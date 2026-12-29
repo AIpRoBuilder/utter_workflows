@@ -1,0 +1,1177 @@
+{
+  "schema_version": 1,
+  "description": "Safe standard full-body pose metadata from ai-pose-gallery-zh (全身单人・标准系). Images are not copied. Used as semantic reference for hand-authored approximate 3D white-model poses.",
+  "source_note": "Pose names/categories/angles come from the third-party gallery metadata. Original pose images and data belong to their author; image downloading/redistribution is prohibited by the gallery. Only metadata is retained here.",
+  "excluded": "Sexy / upper-body adult / couple systems are intentionally excluded.",
+  "pose_count": 73,
+  "poses": [
+    {
+      "id": "P001",
+      "name": "后仰坐・单膝立起",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P001"
+    },
+    {
+      "id": "P002",
+      "name": "单手支撑・双腿斜向前伸",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P002"
+    },
+    {
+      "id": "P003",
+      "name": "双手后撑挺胸",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P003"
+    },
+    {
+      "id": "P004",
+      "name": "三角坐・双膝左倾",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P004"
+    },
+    {
+      "id": "P005",
+      "name": "单膝立起・手抚发",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P005"
+    },
+    {
+      "id": "P006",
+      "name": "双腿斜伸・手扶腰",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P006"
+    },
+    {
+      "id": "P007",
+      "name": "双肘支撑斜倚坐",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P007"
+    },
+    {
+      "id": "P008",
+      "name": "单膝立起・双手抱头后",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P008"
+    },
+    {
+      "id": "P009",
+      "name": "向右倾・肘部支撑",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P009"
+    },
+    {
+      "id": "P010",
+      "name": "手抚脚踝",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P010"
+    },
+    {
+      "id": "P011",
+      "name": "双手抱头・挺胸后仰",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P011"
+    },
+    {
+      "id": "P012",
+      "name": "单膝立起・托腮",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P012"
+    },
+    {
+      "id": "P013",
+      "name": "双腿悬空后倚",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P013"
+    },
+    {
+      "id": "P014",
+      "name": "握脚踝・单膝立起",
+      "category": "坐姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P014"
+    },
+    {
+      "id": "P015",
+      "name": "站立・对立式平衡・手扶腰",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P015"
+    },
+    {
+      "id": "P016",
+      "name": "站立・双手撩发",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P016"
+    },
+    {
+      "id": "P017",
+      "name": "站立・回眸顾盼",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P017"
+    },
+    {
+      "id": "P018",
+      "name": "站立・双手扶腰",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P018"
+    },
+    {
+      "id": "P019",
+      "name": "站立・双臂上举伸展",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P019"
+    },
+    {
+      "id": "P020",
+      "name": "站立・单手抚后脑",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P020"
+    },
+    {
+      "id": "P021",
+      "name": "站立・一手抚颈一手扶腿",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P021"
+    },
+    {
+      "id": "P022",
+      "name": "站立・双臂后展挺胸",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P022"
+    },
+    {
+      "id": "P024",
+      "name": "站立・单腿后抬",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P024"
+    },
+    {
+      "id": "P025",
+      "name": "站立・分腿双手扶腰",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P025"
+    },
+    {
+      "id": "P026",
+      "name": "站立・单臂上举顶胯",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P026"
+    },
+    {
+      "id": "P027",
+      "name": "站立・双手抚后颈",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P027"
+    },
+    {
+      "id": "P029",
+      "name": "站立・发丝飘扬",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P029"
+    },
+    {
+      "id": "P030",
+      "name": "站立・踮脚双臂V字",
+      "category": "站姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P030"
+    },
+    {
+      "id": "P031",
+      "name": "跪立・双手扶腿",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P031"
+    },
+    {
+      "id": "P032",
+      "name": "跪立・双手抱头后",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P032"
+    },
+    {
+      "id": "P033",
+      "name": "单膝跪・手扶膝",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P033"
+    },
+    {
+      "id": "P034",
+      "name": "跪立・上体后仰",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P034"
+    },
+    {
+      "id": "P035",
+      "name": "跪立・双臂上举",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P035"
+    },
+    {
+      "id": "P036",
+      "name": "跪立・一手撩发一手扶腰",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P036"
+    },
+    {
+      "id": "P037",
+      "name": "单膝跪・仰望",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P037"
+    },
+    {
+      "id": "P038",
+      "name": "跪立・侧倾・手触地",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P038"
+    },
+    {
+      "id": "P039",
+      "name": "跪立・双手扶腰后仰",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P039"
+    },
+    {
+      "id": "P040",
+      "name": "跪立・摆胯・单臂上举",
+      "category": "跪立",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P040"
+    },
+    {
+      "id": "P041",
+      "name": "女孩坐・双手扶腿",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P041"
+    },
+    {
+      "id": "P042",
+      "name": "女孩坐・双手前撑",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P042"
+    },
+    {
+      "id": "P043",
+      "name": "女孩坐・双手抱头后",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P043"
+    },
+    {
+      "id": "P044",
+      "name": "女孩坐・双手后撑",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P044"
+    },
+    {
+      "id": "P045",
+      "name": "侧坐・双腿斜向右侧",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P045"
+    },
+    {
+      "id": "P046",
+      "name": "侧坐・手扶脸颊",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P046"
+    },
+    {
+      "id": "P047",
+      "name": "侧坐・单臂上伸",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P047"
+    },
+    {
+      "id": "P048",
+      "name": "女孩坐・手抚颈侧",
+      "category": "侧坐・女孩坐",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P048"
+    },
+    {
+      "id": "P049",
+      "name": "仰卧・双臂过头",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P049"
+    },
+    {
+      "id": "P050",
+      "name": "侧卧・托腮",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P050"
+    },
+    {
+      "id": "P051",
+      "name": "俯卧・抬腿",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P051"
+    },
+    {
+      "id": "P052",
+      "name": "仰卧・单膝立起",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P052"
+    },
+    {
+      "id": "P054",
+      "name": "侧卧・腰线曲线",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P054"
+    },
+    {
+      "id": "P056",
+      "name": "仰卧・双腿竖直向上",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P056"
+    },
+    {
+      "id": "P057",
+      "name": "侧卧・单臂过头",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P057"
+    },
+    {
+      "id": "P058",
+      "name": "俯卧・以臂枕头",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P058"
+    },
+    {
+      "id": "P059",
+      "name": "仰卧・胸口上挺",
+      "category": "趴卧",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P059"
+    },
+    {
+      "id": "P061",
+      "name": "蹲姿・手扶膝",
+      "category": "蹲姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P061"
+    },
+    {
+      "id": "P062",
+      "name": "蹲姿・单手触地",
+      "category": "蹲姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P062"
+    },
+    {
+      "id": "P063",
+      "name": "蹲姿・托腮",
+      "category": "蹲姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P063"
+    },
+    {
+      "id": "P064",
+      "name": "蹲姿・手抚发",
+      "category": "蹲姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P064"
+    },
+    {
+      "id": "P065",
+      "name": "蹲姿・踮脚双手触地",
+      "category": "蹲姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P065"
+    },
+    {
+      "id": "P066",
+      "name": "蹲姿・回头",
+      "category": "蹲姿",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P066"
+    },
+    {
+      "id": "P067",
+      "name": "前倾・手扶膝",
+      "category": "前倾",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P067"
+    },
+    {
+      "id": "P068",
+      "name": "前倾・手触小腿",
+      "category": "前倾",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P068"
+    },
+    {
+      "id": "P069",
+      "name": "前倾・单手扶腰・仰望",
+      "category": "前倾",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P069"
+    },
+    {
+      "id": "P070",
+      "name": "前倾・手扶大腿・臀部后坐",
+      "category": "前倾",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P070"
+    },
+    {
+      "id": "P071",
+      "name": "前倾・双臂自然下垂",
+      "category": "前倾",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P071"
+    },
+    {
+      "id": "P072",
+      "name": "前倾・单腿后抬",
+      "category": "前倾",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P072"
+    },
+    {
+      "id": "P073",
+      "name": "后仰・站姿挺背",
+      "category": "后仰・挺背",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P073"
+    },
+    {
+      "id": "P074",
+      "name": "跪立・双手后撑后仰",
+      "category": "后仰・挺背",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P074"
+    },
+    {
+      "id": "P075",
+      "name": "后仰・双臂上举挺身",
+      "category": "后仰・挺背",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P075"
+    },
+    {
+      "id": "P077",
+      "name": "扭身・站姿展臂",
+      "category": "扭身",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P077"
+    },
+    {
+      "id": "P078",
+      "name": "扭身・跪立回望",
+      "category": "扭身",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P078"
+    },
+    {
+      "id": "P079",
+      "name": "扭身・坐姿上体扭转",
+      "category": "扭身",
+      "source_system": "全身单人・标准系",
+      "angles": [
+        "正面",
+        "俯视",
+        "仰视",
+        "侧面",
+        "斜侧"
+      ],
+      "source_gallery": "https://ai-pose-gallery.pages.dev/",
+      "source_repo": "https://github.com/anhao/ai-pose-gallery-zh",
+      "source_pose_number": "P079"
+    }
+  ]
+}

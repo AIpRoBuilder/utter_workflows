@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "log": "nodes/2aaa555a2de54957956bf695aeb8e617/00000001/logs/CharacterRequest_test.log",
+    "source": "nodes/2aaa555a2de54957956bf695aeb8e617/00000001/CharacterRequest.py",
+    "test": "nodes/2aaa555a2de54957956bf695aeb8e617/00000001/tests/test_CharacterRequest.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039",
+    "test": "3ecdc65bd513367a7b72eae71f6a83f4758aa0b8bd7c918d6bf1adf9deba5bc3"
+  },
+  "fingerprint_inputs": {
+    "parents": {},
+    "scheme": "utter-agent-1",
+    "spec": "fdc604a724d15029908ff4d7fac841bafdb39ffef18b8f84878536d811618047"
+  },
+  "input_fingerprint": "ae9536dfd1cb509c4eb8b69c7779a5cd8205725033aa7685f9a1fd01e5a70764",
+  "node_id": "2aaa555a2de54957956bf695aeb8e617",
+  "node_name": "CharacterRequest",
+  "scheme": "utter-agent-1",
+  "source_digest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039",
+  "spec": {
+    "desc": "Parse and validate the labeled request for character name, appearance description, action, and optional duration/fps/resolution (defaults 4 seconds, 24 fps, 720x720).",
+    "enable": true,
+    "ext_data": {
+      "desc": "Plain text with labeled fields 名字/name, 形象/appearance, 动作/action, and optional 时长/duration, 帧率/fps, 分辨率/resolution.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "request": "string"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterRequest",
+    "type": "CharacterRequest"
+  },
+  "version": 1
+}

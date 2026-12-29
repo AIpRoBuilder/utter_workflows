@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "log": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000012/logs/ActionPlan_test.log",
+    "source": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000012/ActionPlan.py",
+    "test": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000012/tests/test_ActionPlan.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "e544c047a92e15f81e3b7b8598189235d22158725c652aec161211ccae0ffc07",
+    "test": "b4603d8976f2c1a2effde8a5168b016cca54051b89b5a2368285390ad39fa4f1"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionInterpreter": "e1a861f286a48a2eedac92c2cca7e262e5c1eb2bfc477dc73de94c52f2992e32",
+      "BaseMotion": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+      "LimbMotion": "0456c335c96ebd6c1da9ee4e78304f45776332b9404f15e77142490191253f4f",
+      "TorsoHeadMotion": "c8f399e76a251e966be662968d568875c342fa6183b5c4613e857edbc64c91a4"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "3088d7281db7ea6361170841de9bae56fb64419f0de7fb6ef35d1e2f621165b3"
+  },
+  "input_fingerprint": "d6bb7a4861402d0b899452c3006ca51006ca38a9dd0560ed5682e2e2852be8ca",
+  "node_id": "e9062f52e5f8421ea444a8b3cc5b695d",
+  "node_name": "ActionPlan",
+  "scheme": "utter-agent-1",
+  "source_digest": "e544c047a92e15f81e3b7b8598189235d22158725c652aec161211ccae0ffc07",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionInterpreter",
+      "BaseMotion",
+      "LimbMotion",
+      "TorsoHeadMotion"
+    ],
+    "desc": "Merge the limb and torso/head channel plans into the final complete keyframe plan (16 rotations + 2 locations); validate coverage, preserve base metadata, use optional interpreter label and include channel joint reports/override lists. BlenderAnimator renders this final plan.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionPlan",
+    "type": "ActionPlan"
+  },
+  "version": 12
+}

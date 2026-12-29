@@ -1,0 +1,42 @@
+{
+  "artifacts": {
+    "log": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000007/logs/ActionPlan_test.log",
+    "source": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000007/ActionPlan.py",
+    "test": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000007/tests/test_ActionPlan.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "0ecebe53019e62acfdbb47b4d5be82a40f7054e076a51dc98dfe6cd1a5359525",
+    "test": "2af5a0bd1735395abeb37559e1bf81627a03189f91ed891a9658979aecb70a92"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionLibrary": "df01b59da7198c458ff5d7a9a766f07d1cef0598e10eaea953428c0f11a7048c",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "d8ae0fbc3e9f3a6c31de08ad8371edcba46f326872ebe9ebb02d5e7a63892158"
+  },
+  "input_fingerprint": "c72f1567b75a4e7a6649d868de9c05b3ca23fa0258d7b8fbdfa7519867557f60",
+  "node_id": "e9062f52e5f8421ea444a8b3cc5b695d",
+  "node_name": "ActionPlan",
+  "scheme": "utter-agent-1",
+  "source_digest": "0ecebe53019e62acfdbb47b4d5be82a40f7054e076a51dc98dfe6cd1a5359525",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionLibrary"
+    ],
+    "desc": "Consume the resolved ActionLibrary plan and convert it into validated one-based frame keyframes for the requested duration/fps. Daily presets include grounded kneel_sway (卧跪晃动) and the new kneel_sit (跪坐, seated on the knees), plus all library poses/transitions.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionPlan",
+    "type": "ActionPlan"
+  },
+  "version": 7
+}

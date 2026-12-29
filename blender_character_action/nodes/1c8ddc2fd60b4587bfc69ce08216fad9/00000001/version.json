@@ -1,0 +1,46 @@
+{
+  "artifacts": {
+    "log": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000001/logs/CharacterResult_test.log",
+    "source": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000001/CharacterResult.py",
+    "test": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000001/tests/test_CharacterResult.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "ba8246906837172a95d0c84442028f7024bdfc2a5a43206f0657af021d9bc3d2",
+    "test": "56447795124985ce93806ef6ef3d5c2743016ef365461259820b959ea7ebff91"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionPlan": "23c10351dc53f56dc536a7f24d898eb8eac7fea356509abd953b15f8737a5bb9",
+      "BlenderAnimator": "24aa37708d3b10bdfeaf5e9983069172f0bbdbbcd8483ba6a6d6fa18909c8a96",
+      "CharacterLookup": "80ebebe40f9b304480c33da9ed8d3a63d3462a1558a00d1a864d9227fd898d38",
+      "CharacterRequest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "1e9cbd45513f02bf1e362de26d5d2ee8cabb2ff4311ebb339bab9d9e63fab7ee"
+  },
+  "input_fingerprint": "bf14c1d43e91e2c9aee78edfd78e7ca42dbf7db017975c32f5e66e37361d3ee1",
+  "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+  "node_name": "CharacterResult",
+  "scheme": "utter-agent-1",
+  "source_digest": "ba8246906837172a95d0c84442028f7024bdfc2a5a43206f0657af021d9bc3d2",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "CharacterLookup",
+      "ActionPlan",
+      "BlenderAnimator"
+    ],
+    "desc": "Verify the MP4, .blend and preview, summarize the character/action result, and emit an archive record with intended library paths for a newly generated character.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterResult",
+    "type": "CharacterResult"
+  },
+  "version": 1
+}

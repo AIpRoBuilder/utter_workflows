@@ -1,0 +1,49 @@
+{
+  "artifacts": {
+    "log": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000009/logs/CharacterResult_test.log",
+    "source": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000009/CharacterResult.py",
+    "test": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000009/tests/test_CharacterResult.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "afee96fca6aa59672dfca72c6b005f5751fba5bfe6a8dff8118b0f102d85e421",
+    "test": "4a43924de0b4203ad2a5467e9ec6945459118e0ef7ff1962b4e711e906b2d87e"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionLibrary": "df01b59da7198c458ff5d7a9a766f07d1cef0598e10eaea953428c0f11a7048c",
+      "ActionPlan": "0ecebe53019e62acfdbb47b4d5be82a40f7054e076a51dc98dfe6cd1a5359525",
+      "BlenderAnimator": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+      "FrameExporter": "5787f3e9da10d1226471914a352d4127bad189e8f70f9821b13a414062bae713"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "d74da10a7e437ae8d1bfa7df94e70dd3d6e1515243d6d11ab7b1419cde6fa241"
+  },
+  "input_fingerprint": "2dc3a8941825fd6656e8938dbe38d2d2b13c55151d61749e98fa85d3eda06ac2",
+  "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+  "node_name": "CharacterResult",
+  "revalidated_from": 8,
+  "scheme": "utter-agent-1",
+  "source_digest": "afee96fca6aa59672dfca72c6b005f5751fba5bfe6a8dff8118b0f102d85e421",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionLibrary",
+      "ActionPlan",
+      "BlenderAnimator",
+      "FrameExporter"
+    ],
+    "desc": "Verify the white-model MP4 and the 2-second screenshots, then deliver only those outputs with action/metadata. 4s => 2 screenshots; no every-frame list, .blend, character archive, initial image or AI video.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterResult",
+    "type": "CharacterResult"
+  },
+  "version": 9
+}

@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "log": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000016/logs/CharacterResult_test.log",
+    "source": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000016/CharacterResult.py",
+    "test": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000016/tests/test_CharacterResult.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "275284e04d2bfa1dfc5e9ce87fde1d00211fdf13b12a2941d40d9e9d496a600a",
+    "test": "8194e7973681aa158a30a97a670af1a053c11add3b45219bd663259f623a3ddb"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionLibrary": "a4688275bcb691f221376649f89e1a171f4ced3fd6544925864cacde939bdd72",
+      "ActionPlan": "368ed1a1eb6482c32c569dd6e4d377e2902c50bca91e16f1781faf632dd6e4f5",
+      "BlenderAnimator": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+      "FrameExporter": "5787f3e9da10d1226471914a352d4127bad189e8f70f9821b13a414062bae713"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "174f5ae6ee3ddb478cadcdd779179855aad5b8b374aa428f31df88d080b1ed02"
+  },
+  "input_fingerprint": "553beca3924915baec4ea12f86b8cd453e4cd46c87e190a1510a1ad7366aa3a3",
+  "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+  "node_name": "CharacterResult",
+  "scheme": "utter-agent-1",
+  "source_digest": "275284e04d2bfa1dfc5e9ce87fde1d00211fdf13b12a2941d40d9e9d496a600a",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionLibrary",
+      "ActionPlan",
+      "BlenderAnimator",
+      "FrameExporter"
+    ],
+    "desc": "Verify the white-model MP4 and every-2-second screenshots, then deliver only those outputs and propagate the limb/torso/head channel joint breakdown plus the gravity/comfort support plan. No every-frame list, .blend, character archive, initial image or AI video.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterResult",
+    "type": "CharacterResult"
+  },
+  "version": 16
+}

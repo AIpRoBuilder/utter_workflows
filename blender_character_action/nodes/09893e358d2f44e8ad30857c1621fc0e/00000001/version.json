@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "log": "nodes/09893e358d2f44e8ad30857c1621fc0e/00000001/logs/ActionCatalog_test.log",
+    "source": "nodes/09893e358d2f44e8ad30857c1621fc0e/00000001/ActionCatalog.py",
+    "test": "nodes/09893e358d2f44e8ad30857c1621fc0e/00000001/tests/test_ActionCatalog.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "59c9b5942220f8b8cf3ca758988977876c0085e7ba8c4c24238f1c84bd2375bb",
+    "test": "93f9134988f9a26bce12bceedcbd9710f43d5b8a7bbb4cd560ff32f9ca4d2798"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "51be715a3748a2bdf3c180401a1263a3390a641271c1093e874c571e8a497fcb"
+  },
+  "input_fingerprint": "01d8b9911bb1e701c68dc5c1e730de858be9113f74a752281715f440ddf9d421",
+  "node_id": "09893e358d2f44e8ad30857c1621fc0e",
+  "node_name": "ActionCatalog",
+  "scheme": "utter-agent-1",
+  "source_digest": "59c9b5942220f8b8cf3ca758988977876c0085e7ba8c4c24238f1c84bd2375bb",
+  "spec": {
+    "depends": [
+      "CharacterRequest"
+    ],
+    "desc": "Read the local Blender action library and expose its 20 daily actions, 73 safe poses, transition/category syntax and limb vs torso/head control groups for the host interpreter.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionCatalog",
+    "type": "ActionCatalog"
+  },
+  "version": 1
+}

@@ -1,0 +1,44 @@
+{
+  "artifacts": {
+    "log": "nodes/e52d31386823416aaca781f59119a3be/00000002/logs/LimbMotion_test.log",
+    "source": "nodes/e52d31386823416aaca781f59119a3be/00000002/LimbMotion.py",
+    "test": "nodes/e52d31386823416aaca781f59119a3be/00000002/tests/test_LimbMotion.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "0456c335c96ebd6c1da9ee4e78304f45776332b9404f15e77142490191253f4f",
+    "test": "aa9c415912efb9b7d91558e645e7c5d4d83c544bf07b3bf7ae78a866e2899c51"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionInterpreter": "e1a861f286a48a2eedac92c2cca7e262e5c1eb2bfc477dc73de94c52f2992e32",
+      "BaseMotion": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "4c1c733807f6ec75e93d945501250d7e7a3181880d347e7f60c4149ef2a7058f"
+  },
+  "input_fingerprint": "785a1aea8f77379a1766e882f1f622f08d6dccac987a7827e2dc257485f42efc",
+  "node_id": "e52d31386823416aaca781f59119a3be",
+  "node_name": "LimbMotion",
+  "scheme": "utter-agent-1",
+  "source_digest": "0456c335c96ebd6c1da9ee4e78304f45776332b9404f15e77142490191253f4f",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionInterpreter",
+      "BaseMotion"
+    ],
+    "desc": "Extract the 12 arm/leg controls from the base motion, apply interpreter limb overrides (custom rotation curves) in preference to scale/include, otherwise scale/include; output limb channel plan plus per-axis joint amplitudes and moved/held joints.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "LimbMotion",
+    "type": "LimbMotion"
+  },
+  "version": 2
+}

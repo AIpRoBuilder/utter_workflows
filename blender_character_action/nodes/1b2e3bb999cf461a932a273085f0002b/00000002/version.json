@@ -1,0 +1,43 @@
+{
+  "artifacts": {
+    "log": "nodes/1b2e3bb999cf461a932a273085f0002b/00000002/logs/CharacterLookup_test.log",
+    "source": "nodes/1b2e3bb999cf461a932a273085f0002b/00000002/CharacterLookup.py",
+    "test": "nodes/1b2e3bb999cf461a932a273085f0002b/00000002/tests/test_CharacterLookup.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "3dda2da9681cff456650416d37af7c431cf1d5cc5245b8828e14d63005c464f2",
+    "test": "453c5ffa35ab9e2de217350d86cf7a659acb0fd12199d5572c62b1b3e2063c60"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "CharacterRequest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "f2a628d2f90bd96c88a1a6bc078060c85e6b89703bd0c4d1d072eb83b704f635"
+  },
+  "input_fingerprint": "fa67e596d23d1b0d4c46f0c53c749ed070cebf5808de62c91ddc5630f8b6e33f",
+  "node_id": "1b2e3bb999cf461a932a273085f0002b",
+  "node_name": "CharacterLookup",
+  "scheme": "utter-agent-1",
+  "source_digest": "3dda2da9681cff456650416d37af7c431cf1d5cc5245b8828e14d63005c464f2",
+  "spec": {
+    "depends": [
+      "CharacterRequest"
+    ],
+    "desc": "Read <library_root>/index.json, match the requested name/aliases, reuse a matching rigged .blend plus stored appearance and initial image, or normalize a new appearance profile and require a host-supplied initial image.",
+    "enable": true,
+    "ext_data": {
+      "desc": "JSON object {\"lookup\":{\"name\":\"...\",\"library_root\":\"/absolute/path/to/characters\",\"appearance\":{...},\"initial_image_path\":\"/absolute/path/to/character-image.png\",\"lookup_note\":\"...\"}}. appearance and initial_image_path are required for a new character; a found character must have a valid stored initial_image_path.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "lookup": "object"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterLookup",
+    "type": "CharacterLookup"
+  },
+  "version": 2
+}

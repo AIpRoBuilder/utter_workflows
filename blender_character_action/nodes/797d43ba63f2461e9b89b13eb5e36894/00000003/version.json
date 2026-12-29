@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "log": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000003/logs/BlenderAnimator_test.log",
+    "source": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000003/BlenderAnimator.py",
+    "test": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000003/tests/test_BlenderAnimator.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "24aa37708d3b10bdfeaf5e9983069172f0bbdbbcd8483ba6a6d6fa18909c8a96",
+    "test": "65a297d1f7f6469018b5877ed9b7c61a82a4e4ed2b3845bfc6a8bd420df42562"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionPlan": "d20e3c6a7835056c8e38f104e244879025871a2dedc6617707d6e9e898b8b485",
+      "CharacterLookup": "3dda2da9681cff456650416d37af7c431cf1d5cc5245b8828e14d63005c464f2",
+      "CharacterRequest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "a2c02c6aab67709f7d10901fbd743dd606826a2f7e807fb4a6f30859eb0cc7ed"
+  },
+  "input_fingerprint": "208962dd95caf6e539b7832659888a2464bc8183f34035914927959e984c4e5a",
+  "node_id": "797d43ba63f2461e9b89b13eb5e36894",
+  "node_name": "BlenderAnimator",
+  "revalidated_from": 2,
+  "scheme": "utter-agent-1",
+  "source_digest": "24aa37708d3b10bdfeaf5e9983069172f0bbdbbcd8483ba6a6d6fa18909c8a96",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "CharacterLookup",
+      "ActionPlan"
+    ],
+    "desc": "Build a procedural stylized character or reopen a library .blend, apply the validated action keyframes, save an editable .blend, and render an H.264 MP4 plus PNG preview through headless Blender.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "BlenderAnimator",
+    "type": "BlenderAnimator"
+  },
+  "version": 3
+}

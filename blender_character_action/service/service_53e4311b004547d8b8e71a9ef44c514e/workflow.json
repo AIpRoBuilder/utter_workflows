@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "desc": "Parse and validate the white-model action request: action plus optional duration/fps/resolution (defaults 4 seconds, 24 fps, 720x720). No character name, appearance, initial image or library lookup.",
+      "enable": true,
+      "ext_data": {
+        "desc": "Plain text with labeled fields 动作/action and optional 时长/duration, 帧率/fps, 分辨率/resolution. Name/appearance labels are ignored if present.",
+        "type": "user_input"
+      },
+      "inputs_format": {
+        "request": "string"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "CharacterRequest",
+      "type": "CharacterRequest"
+    },
+    {
+      "depends": [
+        "CharacterRequest"
+      ],
+      "desc": "Read the local Blender action library and expose its 20 daily actions, 73 safe poses, transition/category syntax and limb vs torso/head control groups for the host interpreter.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "ActionCatalog",
+      "type": "ActionCatalog"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionCatalog"
+      ],
+      "desc": "Host-agent interpretation step. The assistant reads ActionCatalog/action library and submits a JSON interpretation: one base_action, optional action label, separate limbs and torso_head intents, amplitude scales, include lists, optional per-control override curves, optional summary, and a REQUIRED gravity/comfort object {support, balance, notes}. Prefer safe library poses and natural supported ranges; custom overrides are guard-checked for torso/neck/root/pelvis comfort. Utter nodes do not call LLMs; the assistant fills this node.",
+      "enable": true,
+      "ext_data": {
+        "desc": "JSON object with interpretation: base_action, optional label, limbs/torso_head {intent, amplitude_scale, include, overrides, notes}, optional summary, and REQUIRED comfort {support:[...], balance:\"...\", notes:\"...\"}. overrides maps control -> {rotations|locations:[{at:0..1,value:[x,y,z]}]}.",
+        "type": "user_input"
+      },
+      "inputs_format": {
+        "interpretation": "object"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "ActionInterpreter",
+      "type": "ActionInterpreter"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionInterpreter"
+      ],
+      "desc": "Resolve the interpreter-selected base_action against the local action library: daily actions, 73 safe poses and pose transitions. It no longer matches the raw user query.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "ActionLibrary",
+      "type": "ActionLibrary"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionLibrary"
+      ],
+      "desc": "Generate the complete base action keyframes from the action resolved by ActionLibrary, using the existing 20 daily presets, 73 safe poses and pose transitions. This is the monolithic motion source before channel splitting.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "BaseMotion",
+      "type": "BaseMotion"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionInterpreter",
+        "BaseMotion"
+      ],
+      "desc": "Extract the 12 arm/leg controls from the base motion, apply interpreter limb overrides (custom rotation curves) in preference to scale/include, otherwise scale/include; always retain every BaseMotion frame and add rounded override at-times; output limb channel plan plus per-axis joint amplitudes and moved/held joints.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "LimbMotion",
+      "type": "LimbMotion"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionInterpreter",
+        "BaseMotion"
+      ],
+      "desc": "Extract root/pelvis/spine/head rotations and root/pelvis locations from the base motion, apply interpreter torso/head overrides (custom rotation/location curves) in preference to scale/include, otherwise scale/include; always retain every BaseMotion frame and add rounded override at-times; output channel plan plus per-axis rotation/location amplitudes and moved/held joints.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "TorsoHeadMotion",
+      "type": "TorsoHeadMotion"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionInterpreter",
+        "BaseMotion",
+        "LimbMotion",
+        "TorsoHeadMotion"
+      ],
+      "desc": "Merge the limb and torso/head channel plans into the final complete keyframe plan (16 rotations + 2 locations); validate coverage, preserve base metadata, use optional interpreter label, propagate comfort support/balance, and include channel joint reports/override lists. BlenderAnimator renders this final plan.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "ActionPlan",
+      "type": "ActionPlan"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionPlan"
+      ],
+      "desc": "Reopen the fixed uncoloured v6 standard white mannequin, apply the final merged limb/torso-head action keyframes and render the requested H.264 MP4. Low/front 3/4 camera; no character lookup or colouring.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "BlenderAnimator",
+      "type": "BlenderAnimator"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "BlenderAnimator"
+      ],
+      "desc": "Extract one white-model screenshot every 2 seconds (not every frame) from the rendered MP4, name them screenshot_0001.png..., and verify the exact 2-second screenshot count.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "FrameExporter",
+      "type": "FrameExporter"
+    },
+    {
+      "depends": [
+        "CharacterRequest",
+        "ActionLibrary",
+        "ActionPlan",
+        "BlenderAnimator",
+        "FrameExporter"
+      ],
+      "desc": "Verify the white-model MP4 and every-2-second screenshots, then deliver only those outputs and propagate the limb/torso/head channel joint breakdown plus the gravity/comfort support plan. No every-frame list, .blend, character archive, initial image or AI video.",
+      "enable": true,
+      "ext_data": {
+        "desc": "no need for ext data",
+        "type": "none"
+      },
+      "loop": 1,
+      "meta_node_kind": "WorkflowStepNode",
+      "name": "CharacterResult",
+      "type": "CharacterResult"
+    }
+  ]
+}

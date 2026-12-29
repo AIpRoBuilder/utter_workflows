@@ -1,0 +1,42 @@
+{
+  "artifacts": {
+    "log": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000006/logs/ActionPlan_test.log",
+    "source": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000006/ActionPlan.py",
+    "test": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000006/tests/test_ActionPlan.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "fec7b5643bc26b4e5deb9cb9df768be2ae66c310b51e4317d1ca13793a04379c",
+    "test": "5b43b326127f012cfdf9426ef4c9181f1d91a260485a16469365213882570370"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionLibrary": "df01b59da7198c458ff5d7a9a766f07d1cef0598e10eaea953428c0f11a7048c",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "d59b05b307c1284d21206d3b67fad408be58face5703415579d520c6b74893ae"
+  },
+  "input_fingerprint": "46c6a8083834c108e53de2f17c4bdaed1341211ec62e686675424a9860fd5226",
+  "node_id": "e9062f52e5f8421ea444a8b3cc5b695d",
+  "node_name": "ActionPlan",
+  "scheme": "utter-agent-1",
+  "source_digest": "fec7b5643bc26b4e5deb9cb9df768be2ae66c310b51e4317d1ca13793a04379c",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionLibrary"
+    ],
+    "desc": "Consume the resolved ActionLibrary plan and convert it into validated one-based frame keyframes for the requested duration/fps. Includes daily presets including the new grounded kneel_sway (卧跪晃动) and all library poses/transitions. The kneel_sway preset has a wider lateral sway, alternating braced arms and a grounded two-knee pose.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionPlan",
+    "type": "ActionPlan"
+  },
+  "version": 6
+}

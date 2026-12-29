@@ -1,0 +1,49 @@
+{
+  "artifacts": {
+    "log": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000014/logs/CharacterResult_test.log",
+    "source": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000014/CharacterResult.py",
+    "test": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000014/tests/test_CharacterResult.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "4c5ce60bc207cf38e8d190302d051b79e1cda70399b38caeb92f15e9ee4b00f5",
+    "test": "f7f4940f2ee8c1b0e1e0d598b2f181c678efccafc183b1bd9533a0cc7a57d85d"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionLibrary": "a4688275bcb691f221376649f89e1a171f4ced3fd6544925864cacde939bdd72",
+      "ActionPlan": "e544c047a92e15f81e3b7b8598189235d22158725c652aec161211ccae0ffc07",
+      "BlenderAnimator": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+      "FrameExporter": "5787f3e9da10d1226471914a352d4127bad189e8f70f9821b13a414062bae713"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "00c4c86f1a1685e54d3f93966ec9c94a0d38f425d13c496f4036645fe3c56be1"
+  },
+  "input_fingerprint": "523f52caea5215c362fa857f312ac283daaa242e27383d01756703df865bd22d",
+  "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+  "node_name": "CharacterResult",
+  "revalidated_from": 13,
+  "scheme": "utter-agent-1",
+  "source_digest": "4c5ce60bc207cf38e8d190302d051b79e1cda70399b38caeb92f15e9ee4b00f5",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionLibrary",
+      "ActionPlan",
+      "BlenderAnimator",
+      "FrameExporter"
+    ],
+    "desc": "Verify the white-model MP4 and every-2-second screenshots, then deliver only those outputs and propagate the limb/torso/head channel joint breakdown. No every-frame list, .blend, character archive, initial image or AI video.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterResult",
+    "type": "CharacterResult"
+  },
+  "version": 14
+}

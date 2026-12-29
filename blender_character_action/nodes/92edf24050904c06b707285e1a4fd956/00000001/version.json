@@ -1,0 +1,40 @@
+{
+  "artifacts": {
+    "log": "nodes/92edf24050904c06b707285e1a4fd956/00000001/logs/ActionLibrary_test.log",
+    "source": "nodes/92edf24050904c06b707285e1a4fd956/00000001/ActionLibrary.py",
+    "test": "nodes/92edf24050904c06b707285e1a4fd956/00000001/tests/test_ActionLibrary.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "df01b59da7198c458ff5d7a9a766f07d1cef0598e10eaea953428c0f11a7048c",
+    "test": "ace8790511a7ff0860e6eb8b01b2f9aa8363e7c7e25f41a540fd6e3407eaddbb"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "3a7482c13af3077b952c10789a6c76659ac1cc57f3ee9f8f387172d7b2f20746"
+  },
+  "input_fingerprint": "3885170034f75c9faa7acd4ffd35f6f55eb61d7762b97342e7e8a92624de6432",
+  "node_id": "92edf24050904c06b707285e1a4fd956",
+  "node_name": "ActionLibrary",
+  "scheme": "utter-agent-1",
+  "source_digest": "df01b59da7198c458ff5d7a9a766f07d1cef0598e10eaea953428c0f11a7048c",
+  "spec": {
+    "depends": [
+      "CharacterRequest"
+    ],
+    "desc": "Automatically read the action from CharacterRequest and resolve it against the local Blender action library: 17 daily actions, all 73 safe standard full-body poses, and all ordered pose-to-pose transitions/sequences.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionLibrary",
+    "type": "ActionLibrary"
+  },
+  "version": 1
+}

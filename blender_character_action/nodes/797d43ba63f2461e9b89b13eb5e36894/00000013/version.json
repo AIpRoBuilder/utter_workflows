@@ -1,0 +1,43 @@
+{
+  "artifacts": {
+    "log": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000013/logs/BlenderAnimator_test.log",
+    "source": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000013/BlenderAnimator.py",
+    "test": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000013/tests/test_BlenderAnimator.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+    "test": "e39e652bd5906e5b61010645a4e19bfa613e89f97204276b763997c65dee37f2"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionPlan": "e544c047a92e15f81e3b7b8598189235d22158725c652aec161211ccae0ffc07",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "39fd9e95ce25fe54f0836d61a25ea489204416ed760ccc73afe55db27f24d030"
+  },
+  "input_fingerprint": "b64396fdb304905bac42c42e04a7496fc89e5694549915695671e06258d28662",
+  "node_id": "797d43ba63f2461e9b89b13eb5e36894",
+  "node_name": "BlenderAnimator",
+  "revalidated_from": 12,
+  "scheme": "utter-agent-1",
+  "source_digest": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionPlan"
+    ],
+    "desc": "Reopen the fixed uncoloured v6 standard white mannequin, apply the final merged limb/torso-head action keyframes and render the requested H.264 MP4. Low/front 3/4 camera; no character lookup or colouring.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "BlenderAnimator",
+    "type": "BlenderAnimator"
+  },
+  "version": 13
+}

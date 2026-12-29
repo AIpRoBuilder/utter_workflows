@@ -1,0 +1,188 @@
+{
+  "changed_nodes": [
+    "ActionInterpreter",
+    "ActionLibrary",
+    "LimbMotion",
+    "TorsoHeadMotion",
+    "ActionPlan",
+    "BlenderAnimator",
+    "CharacterResult"
+  ],
+  "digests": {
+    "requirement": "62cbfff0964e438c0c7e0a3c9d9cb4fcf5ea96bba78427c0a8eb2549a1a11c64",
+    "workflow": "a479a2069056873ee0d37dc23a2caf62da7322e111449a9c23ec4651a4852864"
+  },
+  "input_fingerprint": "1668f759b3a1721435409003c268c6913fee065fa1e0e1a169ae3e1a0e633287",
+  "nodes": {
+    "ActionCatalog": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/ActionCatalog_test.log",
+        "source": "workflows/00000016/ActionCatalog.py",
+        "test": "workflows/00000016/tests/test_ActionCatalog.py"
+      },
+      "digests": {
+        "source": "59c9b5942220f8b8cf3ca758988977876c0085e7ba8c4c24238f1c84bd2375bb",
+        "test": "93f9134988f9a26bce12bceedcbd9710f43d5b8a7bbb4cd560ff32f9ca4d2798"
+      },
+      "input_fingerprint": "01d8b9911bb1e701c68dc5c1e730de858be9113f74a752281715f440ddf9d421",
+      "node_id": "09893e358d2f44e8ad30857c1621fc0e",
+      "node_name": "ActionCatalog",
+      "version": 1
+    },
+    "ActionInterpreter": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/ActionInterpreter_test.log",
+        "source": "workflows/00000016/ActionInterpreter.py",
+        "test": "workflows/00000016/tests/test_ActionInterpreter.py"
+      },
+      "digests": {
+        "source": "b58fbd59eeeb8fd72389d798c9a49b762a56044b74755785a7c1a16543c4e78c",
+        "test": "8ff9d1c9e6c15f64e284f2ea1a2fdb523607b17e37f762b3f9f64d469a10f8a9"
+      },
+      "input_fingerprint": "51b281274f1b0afbe0a1356f266518851321a3f18bc784131f9fa1e8ccbd8ba1",
+      "node_id": "6e3b6fcb94704fd78e4608df17f3f2cc",
+      "node_name": "ActionInterpreter",
+      "version": 3
+    },
+    "ActionLibrary": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/ActionLibrary_test.log",
+        "source": "workflows/00000016/ActionLibrary.py",
+        "test": "workflows/00000016/tests/test_ActionLibrary.py"
+      },
+      "digests": {
+        "source": "a4688275bcb691f221376649f89e1a171f4ced3fd6544925864cacde939bdd72",
+        "test": "c1afd18674177dc7e1fc6fe7fb82204ef94b59c32756a62607cfab2ff752ffb1"
+      },
+      "input_fingerprint": "1a8aa860c5bec3ef960e45ba6f3ffa00abd1d1b9f7a4b10afde3238efe91a90f",
+      "node_id": "92edf24050904c06b707285e1a4fd956",
+      "node_name": "ActionLibrary",
+      "version": 4
+    },
+    "ActionPlan": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/ActionPlan_test.log",
+        "source": "workflows/00000016/ActionPlan.py",
+        "test": "workflows/00000016/tests/test_ActionPlan.py"
+      },
+      "digests": {
+        "source": "368ed1a1eb6482c32c569dd6e4d377e2902c50bca91e16f1781faf632dd6e4f5",
+        "test": "80c2404227642e6f1e5d3e842b51306095d844ad7e4d9df32cf5c3267ffcd2e2"
+      },
+      "input_fingerprint": "8dcb20d9adaa6a922921f0123d77170ff26bb15702279b72902d717a16d33f2b",
+      "node_id": "e9062f52e5f8421ea444a8b3cc5b695d",
+      "node_name": "ActionPlan",
+      "version": 14
+    },
+    "BaseMotion": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/BaseMotion_test.log",
+        "source": "workflows/00000016/BaseMotion.py",
+        "test": "workflows/00000016/tests/test_BaseMotion.py"
+      },
+      "digests": {
+        "source": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+        "test": "ccd712fd9fd8b1756f7027c6394dc061a33326452407844e872a73f91eabeb08"
+      },
+      "input_fingerprint": "c3f07cd1b84750ba2198983b513ab5872e1c26c15351b2131bd33a88d7c4e334",
+      "node_id": "22d90f9357cd401aa59d51fe06dcdd0c",
+      "node_name": "BaseMotion",
+      "version": 1
+    },
+    "BlenderAnimator": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/BlenderAnimator_test.log",
+        "source": "workflows/00000016/BlenderAnimator.py",
+        "test": "workflows/00000016/tests/test_BlenderAnimator.py"
+      },
+      "digests": {
+        "source": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+        "test": "e39e652bd5906e5b61010645a4e19bfa613e89f97204276b763997c65dee37f2"
+      },
+      "input_fingerprint": "e846fd4e5eb301197b750545c953254b3975f4e3bfa2e7c547fd79d6ae7c2b83",
+      "node_id": "797d43ba63f2461e9b89b13eb5e36894",
+      "node_name": "BlenderAnimator",
+      "version": 15
+    },
+    "CharacterRequest": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/CharacterRequest_test.log",
+        "source": "workflows/00000016/CharacterRequest.py",
+        "test": "workflows/00000016/tests/test_CharacterRequest.py"
+      },
+      "digests": {
+        "source": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+        "test": "a05d118a8087dda3638325bce86325afd16b272fc053fe4e8e3c5c43c81849a8"
+      },
+      "input_fingerprint": "7a9fd4b75eb8d83feca5614e2f987d6bb7f399067474a07ae543293ca9912a9d",
+      "node_id": "2aaa555a2de54957956bf695aeb8e617",
+      "node_name": "CharacterRequest",
+      "version": 2
+    },
+    "CharacterResult": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/CharacterResult_test.log",
+        "source": "workflows/00000016/CharacterResult.py",
+        "test": "workflows/00000016/tests/test_CharacterResult.py"
+      },
+      "digests": {
+        "source": "275284e04d2bfa1dfc5e9ce87fde1d00211fdf13b12a2941d40d9e9d496a600a",
+        "test": "8194e7973681aa158a30a97a670af1a053c11add3b45219bd663259f623a3ddb"
+      },
+      "input_fingerprint": "553beca3924915baec4ea12f86b8cd453e4cd46c87e190a1510a1ad7366aa3a3",
+      "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+      "node_name": "CharacterResult",
+      "version": 16
+    },
+    "FrameExporter": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/FrameExporter_test.log",
+        "source": "workflows/00000016/FrameExporter.py",
+        "test": "workflows/00000016/tests/test_FrameExporter.py"
+      },
+      "digests": {
+        "source": "5787f3e9da10d1226471914a352d4127bad189e8f70f9821b13a414062bae713",
+        "test": "919c3ef0137d08c6158971af64d55d5f311e10bffc6afa7b5a37cb2bc119a244"
+      },
+      "input_fingerprint": "370c91b597b55b8e6f4654dcbeb6b7afd6a6531fe0156bbaea5d493e01e60c08",
+      "node_id": "cc135b00c92e4a2f81305fa4a72d4e4d",
+      "node_name": "FrameExporter",
+      "version": 2
+    },
+    "LimbMotion": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/LimbMotion_test.log",
+        "source": "workflows/00000016/LimbMotion.py",
+        "test": "workflows/00000016/tests/test_LimbMotion.py"
+      },
+      "digests": {
+        "source": "471bd544ab26ace116774c37e7a54bbd163311f325832258811397b425fe4df0",
+        "test": "aa9c415912efb9b7d91558e645e7c5d4d83c544bf07b3bf7ae78a866e2899c51"
+      },
+      "input_fingerprint": "76e1d9481ba4ebb6ec1d21a25d6151c6dc10241d236c1aafac6ab12253eadfd5",
+      "node_id": "e52d31386823416aaca781f59119a3be",
+      "node_name": "LimbMotion",
+      "version": 4
+    },
+    "TorsoHeadMotion": {
+      "artifacts": {
+        "log": "workflows/00000016/logs/TorsoHeadMotion_test.log",
+        "source": "workflows/00000016/TorsoHeadMotion.py",
+        "test": "workflows/00000016/tests/test_TorsoHeadMotion.py"
+      },
+      "digests": {
+        "source": "11323cc902b19f52d69cc61eacf6ff92e9931829570c04d58eef4f230ad7b4b1",
+        "test": "134448ddd5cfebf92e98fbb37256c89b21099ae230dc9554c4cc8c96b71e8c3b"
+      },
+      "input_fingerprint": "c8e9940d7c17a7682e5af0483c7d7cfc5621aa2a7d0f85ec9331bf05eb39daa3",
+      "node_id": "b59333406b24457fb805a69b5e20496b",
+      "node_name": "TorsoHeadMotion",
+      "version": 4
+    }
+  },
+  "plan_digest": "b076f92546f657b52f54bb08b0943e6b3ea013df1b21fedb5eea1f5bd4282802",
+  "requirement_md_path": "workflows/00000016/requirement_analysis.md",
+  "version": 16,
+  "workflow_id": "blender_character_action",
+  "workflow_path": "workflows/00000016/workflow.json"
+}

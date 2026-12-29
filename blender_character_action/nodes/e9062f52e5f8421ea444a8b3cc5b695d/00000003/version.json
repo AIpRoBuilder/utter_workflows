@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "log": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000003/logs/ActionPlan_test.log",
+    "source": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000003/ActionPlan.py",
+    "test": "nodes/e9062f52e5f8421ea444a8b3cc5b695d/00000003/tests/test_ActionPlan.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "d20e3c6a7835056c8e38f104e244879025871a2dedc6617707d6e9e898b8b485",
+    "test": "3d72deac5a214ac978fca6d24bdd2eb545a6fc40c859a3fcffeb085c7216538e"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "CharacterLookup": "3dda2da9681cff456650416d37af7c431cf1d5cc5245b8828e14d63005c464f2",
+      "CharacterRequest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "c35e68486b7d9eaa54ae3a4421f6a1f88893565f5ccd25c5c48202c33d553fda"
+  },
+  "input_fingerprint": "4d27824ff54906198811c80af623970cb69fdb20482629696f712873691355ce",
+  "node_id": "e9062f52e5f8421ea444a8b3cc5b695d",
+  "node_name": "ActionPlan",
+  "scheme": "utter-agent-1",
+  "source_digest": "d20e3c6a7835056c8e38f104e244879025871a2dedc6617707d6e9e898b8b485",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "CharacterLookup"
+    ],
+    "desc": "Validate a built-in preset, a sequence of preset segments, or custom keyframes and convert it into one-based frame keyframes. The wave preset is a slower natural 4-second cycle with secondary torso/free-arm/leg motion.",
+    "enable": true,
+    "ext_data": {
+      "desc": "JSON object {\"plan\":{\"preset\":\"wave\"}} or {\"plan\":{\"segments\":[{\"preset\":\"wave\",\"seconds\":2.0}]}} or {\"plan\":{\"keyframes\":[{\"at_seconds\":0.0,\"rotations\":{...},\"locations\":{...}}]}}. Presets: idle, wave, walk, run, jump, bow, turn, sit, dance, punch, kick, clap, point, nod, shake_head, shrug, cheer.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "plan": "object"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionPlan",
+    "type": "ActionPlan"
+  },
+  "version": 3
+}

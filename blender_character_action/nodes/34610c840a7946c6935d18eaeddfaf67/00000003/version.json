@@ -1,0 +1,46 @@
+{
+  "artifacts": {
+    "log": "nodes/34610c840a7946c6935d18eaeddfaf67/00000003/logs/AIVideo_test.log",
+    "source": "nodes/34610c840a7946c6935d18eaeddfaf67/00000003/AIVideo.py",
+    "test": "nodes/34610c840a7946c6935d18eaeddfaf67/00000003/tests/test_AIVideo.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "8526db849f5b33d477727ce666da18d43e612cda2ff98f8665869a1d6ab8dfab",
+    "test": "61e34436dc45118dc9c66b28f4e63b4cf96008fb152f41577f5f4a65a4aadde1"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionPlan": "d20e3c6a7835056c8e38f104e244879025871a2dedc6617707d6e9e898b8b485",
+      "BlenderAnimator": "24aa37708d3b10bdfeaf5e9983069172f0bbdbbcd8483ba6a6d6fa18909c8a96",
+      "CharacterLookup": "3dda2da9681cff456650416d37af7c431cf1d5cc5245b8828e14d63005c464f2",
+      "CharacterRequest": "379ff9142a0469efcd5b4458b69179db5c10ea34d9f9ca40d3ce29a210665039"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "8a2ee5ef3131b219c3de4165e20e1996848e08d397edb991a11a2d4ad80c719b"
+  },
+  "input_fingerprint": "e3d37bd97d9a074a6a0cd73f44a39060760a8887edec1fd97e1c46ff024bb8f4",
+  "node_id": "34610c840a7946c6935d18eaeddfaf67",
+  "node_name": "AIVideo",
+  "scheme": "utter-agent-1",
+  "source_digest": "8526db849f5b33d477727ce666da18d43e612cda2ff98f8665869a1d6ab8dfab",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "CharacterLookup",
+      "ActionPlan",
+      "BlenderAnimator"
+    ],
+    "desc": "Use only the character initial image and the Blender action MP4 as references and call WaveSpeedAI Seedance 2.5 Reference-to-Video with a slower, softer, natural-limb-motion prompt to generate an additional AI MP4 plus PNG preview; no Blender-video screenshots are extracted or sent.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "AIVideo",
+    "type": "AIVideo"
+  },
+  "version": 3
+}

@@ -1,0 +1,96 @@
+from __future__ import annotations
+
+import importlib.util
+import json
+import sys
+from pathlib import Path
+
+import pytest
+from ag_ui_workflow.workflow_types import StepRunOutput
+
+
+def _node_path() -> Path:
+    for parent in (Path(__file__).resolve().parent.parent, Path(__file__).resolve().parent):
+        candidate = parent / "ActionInterpreter.py"
+        if candidate.is_file():
+            return candidate
+    raise FileNotFoundError("ActionInterpreter.py not found next to the test module")
+
+
+def _load_node():
+    path = _node_path()
+    spec = importlib.util.spec_from_file_location("ActionInterpreter_under_test", path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+NODE = _load_node()
+
+
+def _deps():
+    return {
+        "CharacterRequest": StepRunOutput(card={}, derived={"action": "挥手", "duration_seconds": 4.0}),
+        "ActionCatalog": StepRunOutput(card={}, derived={"daily_action_count": 20, "pose_count": 73, "library_root": "/tmp/lib"}),
+    }
+
+
+def _run(payload):
+    return NODE.ActionInterpreter().process_input(json.dumps({"interpretation": payload}, ensure_ascii=False), _deps(), {})
+
+
+def test_identity():
+    meta = NODE.ActionInterpreter().step_meta()
+    assert meta["id"] == "ActionInterpreter"
+    assert meta["dependencies"] == ["CharacterRequest", "ActionCatalog"]
+    assert NODE.ActionInterpreter.INPUT_REQUIRED is True
+
+
+def test_interpreter_splits_and_normalizes_scales():
+    out = _run({
+        "base_action": "wave",
+        "limbs": {"intent": "右臂抬起挥动", "amplitude_scale": {"arms": 1.0, "legs": 0.5}},
+        "torso_head": {"intent": "躯干轻微摆动", "amplitude_scale": 0.8},
+        "summary": "右手挥手并轻微带动躯干",
+    })
+    d = out.derived
+    assert d["base_action"] == "wave"
+    assert d["limbs"]["amplitude_scale"] == {"arms": 1.0, "legs": 0.5}
+    assert d["torso_head"]["amplitude_scale"] == {"torso": 0.8, "head": 0.8}
+    assert out.card["kind"] == "text"
+    assert "动作解释已拆分" in out.card["label"]
+
+
+def test_interpreter_accepts_include_and_rejects_unknown_control():
+    out = _run({
+        "base_action": "wave",
+        "limbs": {"intent": "只动右臂", "include": ["CTRL_upper_arm_R", "CTRL_forearm_R"]},
+        "torso_head": {"intent": "保持躯干", "include": ["CTRL_spine"]},
+    })
+    assert out.derived["limbs"]["include"] == ["CTRL_upper_arm_R", "CTRL_forearm_R"]
+    with pytest.raises(ValueError, match="unknown control"):
+        _run({
+            "base_action": "wave",
+            "limbs": {"intent": "错误肢体", "include": ["CTRL_head"]},
+            "torso_head": {"intent": "躯干"},
+        })
+
+
+def test_interpreter_rejects_bad_scale_and_missing_parts():
+    with pytest.raises(ValueError, match="between 0 and 2"):
+        _run({
+            "base_action": "wave",
+            "limbs": {"intent": "挥手", "amplitude_scale": 3.0},
+            "torso_head": {"intent": "躯干"},
+        })
+    with pytest.raises(ValueError, match="base_action"):
+        _run({
+            "limbs": {"intent": "挥手"},
+            "torso_head": {"intent": "躯干"},
+        })
+    with pytest.raises(ValueError, match="limbs"):
+        _run({
+            "base_action": "wave",
+            "torso_head": {"intent": "躯干"},
+        })

@@ -1,0 +1,48 @@
+{
+  "artifacts": {
+    "log": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000005/logs/CharacterResult_test.log",
+    "source": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000005/CharacterResult.py",
+    "test": "nodes/1c8ddc2fd60b4587bfc69ce08216fad9/00000005/tests/test_CharacterResult.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "996aafcdb2228020a7272868eea14f01ead7f14fc85a37ec2679f169cde05ab3",
+    "test": "1ab2065c85b19e61f1f1b9265c3bd10f19ce04925037882397e06ae5d435660e"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionLibrary": "df01b59da7198c458ff5d7a9a766f07d1cef0598e10eaea953428c0f11a7048c",
+      "ActionPlan": "ccbe5ddaf424e3f753032768c8bb9dd24f2cd212728a10e639f1a1ab789d8919",
+      "BlenderAnimator": "b978c9f78a5261d7afcb20a97903c5b6cd254cbfa622f92dcbbab0dbab9e80a1",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+      "FrameExporter": "6a5749c9ba3b72112ca65a16103a4ae9119e2549c49febe5b0c04a3bb72b2fb4"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "bac8ef31ab6d3a43f469f29f9254dbcc3ebf489d9c52908b3fb66380904d1bf2"
+  },
+  "input_fingerprint": "844cd3e279e4e271759f7e0a89dd836272387c0ff2fe0216fce631460142b8b7",
+  "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+  "node_name": "CharacterResult",
+  "scheme": "utter-agent-1",
+  "source_digest": "996aafcdb2228020a7272868eea14f01ead7f14fc85a37ec2679f169cde05ab3",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionLibrary",
+      "ActionPlan",
+      "BlenderAnimator",
+      "FrameExporter"
+    ],
+    "desc": "Verify the white-model MP4 and every per-frame PNG, then deliver only those outputs with action/metadata. No .blend final, character archive, initial image or AI video.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "CharacterResult",
+    "type": "CharacterResult"
+  },
+  "version": 5
+}

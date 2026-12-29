@@ -1,0 +1,42 @@
+{
+  "artifacts": {
+    "log": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000004/logs/BlenderAnimator_test.log",
+    "source": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000004/BlenderAnimator.py",
+    "test": "nodes/797d43ba63f2461e9b89b13eb5e36894/00000004/tests/test_BlenderAnimator.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "b978c9f78a5261d7afcb20a97903c5b6cd254cbfa622f92dcbbab0dbab9e80a1",
+    "test": "9c2dc70bec7fc8030abbadbc233478932879e4f57375ff1883fedff47c54aaa9"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionPlan": "ccbe5ddaf424e3f753032768c8bb9dd24f2cd212728a10e639f1a1ab789d8919",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "87725e6e74155b40dcdc9a832e3430a86915fd67cfd9b3f2523d1a346786a193"
+  },
+  "input_fingerprint": "2708d0c62772dbccd04d671cc9a6a1cd32c61485ff9d758bda2f5f1e3a3a1159",
+  "node_id": "797d43ba63f2461e9b89b13eb5e36894",
+  "node_name": "BlenderAnimator",
+  "scheme": "utter-agent-1",
+  "source_digest": "b978c9f78a5261d7afcb20a97903c5b6cd254cbfa622f92dcbbab0dbab9e80a1",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionPlan"
+    ],
+    "desc": "Reopen the fixed uncoloured standard white-model .blend, apply the action keyframes and render the requested H.264 white-model MP4. No character lookup, colouring or appearance variation.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "BlenderAnimator",
+    "type": "BlenderAnimator"
+  },
+  "version": 4
+}

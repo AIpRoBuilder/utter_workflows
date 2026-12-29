@@ -1,0 +1,42 @@
+{
+  "artifacts": {
+    "log": "nodes/cc135b00c92e4a2f81305fa4a72d4e4d/00000001/logs/FrameExporter_test.log",
+    "source": "nodes/cc135b00c92e4a2f81305fa4a72d4e4d/00000001/FrameExporter.py",
+    "test": "nodes/cc135b00c92e4a2f81305fa4a72d4e4d/00000001/tests/test_FrameExporter.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "6a5749c9ba3b72112ca65a16103a4ae9119e2549c49febe5b0c04a3bb72b2fb4",
+    "test": "5d114da88e6ddbac0a4c1c9cee6b6573b6a16bb2e55ddbb09861b1450938245f"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "BlenderAnimator": "b978c9f78a5261d7afcb20a97903c5b6cd254cbfa622f92dcbbab0dbab9e80a1",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "60584c4aa59bd47de5c629c345625e15e03a89d73ba5b55e31969deeb630359d"
+  },
+  "input_fingerprint": "d8e0a8863c88cc7ebea033c8f97f6f44bab2b89f40517f8f356ec32fae81b2af",
+  "node_id": "cc135b00c92e4a2f81305fa4a72d4e4d",
+  "node_name": "FrameExporter",
+  "scheme": "utter-agent-1",
+  "source_digest": "6a5749c9ba3b72112ca65a16103a4ae9119e2549c49febe5b0c04a3bb72b2fb4",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "BlenderAnimator"
+    ],
+    "desc": "Extract every frame of the rendered white-model MP4 into ordered PNG screenshots and verify the exact frame count.",
+    "enable": true,
+    "ext_data": {
+      "desc": "no need for ext data",
+      "type": "none"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "FrameExporter",
+    "type": "FrameExporter"
+  },
+  "version": 1
+}

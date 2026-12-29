@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "log": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000001/logs/ActionInterpreter_test.log",
+    "source": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000001/ActionInterpreter.py",
+    "test": "nodes/6e3b6fcb94704fd78e4608df17f3f2cc/00000001/tests/test_ActionInterpreter.py"
+  },
+  "contract_version": "2026.12.11.1",
+  "digests": {
+    "source": "58360438fef27cce740b8514bd28d7d79acd10f8e293e474aeff22ec6482fc91",
+    "test": "78e0f3e4ed3a50521124826e7bc02a462b3062d7c70e2e146e6e24c3ff88e35a"
+  },
+  "fingerprint_inputs": {
+    "parents": {
+      "ActionCatalog": "59c9b5942220f8b8cf3ca758988977876c0085e7ba8c4c24238f1c84bd2375bb",
+      "CharacterRequest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20"
+    },
+    "scheme": "utter-agent-1",
+    "spec": "9a916f5a9d92ea79f21d3ae8b444c9a8fa73800532e36d0df581c8bb2d23b904"
+  },
+  "input_fingerprint": "ea1ec4dd21091c8110718a87384f4b628cfdf8abd2c88733f7779f8b9b56884c",
+  "node_id": "6e3b6fcb94704fd78e4608df17f3f2cc",
+  "node_name": "ActionInterpreter",
+  "scheme": "utter-agent-1",
+  "source_digest": "58360438fef27cce740b8514bd28d7d79acd10f8e293e474aeff22ec6482fc91",
+  "spec": {
+    "depends": [
+      "CharacterRequest",
+      "ActionCatalog"
+    ],
+    "desc": "Host-agent interpretation step. The assistant reads ActionCatalog/action library and submits a JSON interpretation: one base_action plus separate limbs and torso_head intents, amplitude scales and optional control include lists. Utter nodes do not call LLMs; the assistant fills this node.",
+    "enable": true,
+    "ext_data": {
+      "desc": "JSON object with interpretation: {\"base_action\":\"wave\",\"limbs\":{\"intent\":\"...\",\"amplitude_scale\":{\"arms\":1.0,\"legs\":0.6},\"include\":[],\"notes\":\"\"},\"torso_head\":{\"intent\":\"...\",\"amplitude_scale\":{\"torso\":0.8,\"head\":0.7},\"include\":[]},\"summary\":\"...\"}.",
+      "type": "user_input"
+    },
+    "inputs_format": {
+      "interpretation": "object"
+    },
+    "loop": 1,
+    "meta_node_kind": "WorkflowStepNode",
+    "name": "ActionInterpreter",
+    "type": "ActionInterpreter"
+  },
+  "version": 1
+}

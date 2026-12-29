@@ -1,0 +1,77 @@
+{
+  "node_metadata": {
+    "ActionCatalog": {
+      "contract_version": null,
+      "node_id": "09893e358d2f44e8ad30857c1621fc0e",
+      "source_digest": "59c9b5942220f8b8cf3ca758988977876c0085e7ba8c4c24238f1c84bd2375bb",
+      "version": 1
+    },
+    "ActionInterpreter": {
+      "contract_version": null,
+      "node_id": "6e3b6fcb94704fd78e4608df17f3f2cc",
+      "source_digest": "b58fbd59eeeb8fd72389d798c9a49b762a56044b74755785a7c1a16543c4e78c",
+      "version": 3
+    },
+    "ActionLibrary": {
+      "contract_version": null,
+      "node_id": "92edf24050904c06b707285e1a4fd956",
+      "source_digest": "a4688275bcb691f221376649f89e1a171f4ced3fd6544925864cacde939bdd72",
+      "version": 4
+    },
+    "ActionPlan": {
+      "contract_version": null,
+      "node_id": "e9062f52e5f8421ea444a8b3cc5b695d",
+      "source_digest": "368ed1a1eb6482c32c569dd6e4d377e2902c50bca91e16f1781faf632dd6e4f5",
+      "version": 14
+    },
+    "BaseMotion": {
+      "contract_version": null,
+      "node_id": "22d90f9357cd401aa59d51fe06dcdd0c",
+      "source_digest": "eff9fa7826d76a32e506592c92942f520aaac23db28babaef15fe78c56fe7582",
+      "version": 1
+    },
+    "BlenderAnimator": {
+      "contract_version": null,
+      "node_id": "797d43ba63f2461e9b89b13eb5e36894",
+      "source_digest": "bb3e3e8522786c1593a1ff1aa03a50e6298c1fdedd0ccae86ddaaa9d159ba50c",
+      "version": 15
+    },
+    "CharacterRequest": {
+      "contract_version": null,
+      "node_id": "2aaa555a2de54957956bf695aeb8e617",
+      "source_digest": "6ad390c935a6ee59de96696e4d5f45924b9cfcc8ce4d0efb6452a1c0a4915d20",
+      "version": 2
+    },
+    "CharacterResult": {
+      "contract_version": null,
+      "node_id": "1c8ddc2fd60b4587bfc69ce08216fad9",
+      "source_digest": "275284e04d2bfa1dfc5e9ce87fde1d00211fdf13b12a2941d40d9e9d496a600a",
+      "version": 16
+    },
+    "FrameExporter": {
+      "contract_version": null,
+      "node_id": "cc135b00c92e4a2f81305fa4a72d4e4d",
+      "source_digest": "5787f3e9da10d1226471914a352d4127bad189e8f70f9821b13a414062bae713",
+      "version": 2
+    },
+    "LimbMotion": {
+      "contract_version": null,
+      "node_id": "e52d31386823416aaca781f59119a3be",
+      "source_digest": "471bd544ab26ace116774c37e7a54bbd163311f325832258811397b425fe4df0",
+      "version": 4
+    },
+    "TorsoHeadMotion": {
+      "contract_version": null,
+      "node_id": "b59333406b24457fb805a69b5e20496b",
+      "source_digest": "11323cc902b19f52d69cc61eacf6ff92e9931829570c04d58eef4f230ad7b4b1",
+      "version": 4
+    }
+  },
+  "plan_digest": "b076f92546f657b52f54bb08b0943e6b3ea013df1b21fedb5eea1f5bd4282802",
+  "run_id": "f2a5b1ac-ea74-4a5b-8390-2c949a2e1f4c",
+  "schema_version": 1,
+  "trace_id": "f2a5b1ac-ea74-4a5b-8390-2c949a2e1f4c",
+  "updated_at": "2026-12-29T07:16:23+00:00",
+  "workflow_id": "blender_character_action",
+  "workflow_version": 16
+}
